@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.log
+cron_daily.log
+update.log
+.DS_Store

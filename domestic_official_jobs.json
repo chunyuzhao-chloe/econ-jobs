@@ -1,0 +1,6110 @@
+[
+  {
+    "university": "清华大学",
+    "school": "经济管理学院",
+    "position": "助理教授 / 长聘副教授 (经济系/金融系/管理科学与工程)",
+    "city": "北京",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "是",
+    "apply_method": "邮箱申请: scholar@sem.tsinghua.edu.cn",
+    "contact": "清华经管学院师资招聘办公室 scholar@sem.tsinghua.edu.cn",
+    "url": "https://www.sem.tsinghua.edu.cn/js/jszp.htm",
+    "verified": true,
+    "announcement_links": [],
+    "college_url": ""
+  },
+  {
+    "university": "北京大学",
+    "school": "经济学院",
+    "position": "助理教授 / 教学科研岗 (微观/宏观/计量/数字经济/财政学)",
+    "city": "北京",
+    "country": "中国",
+    "ddl": "2026/12/31",
+    "ref_letters_separate": "否",
+    "apply_method": "北京大学人才招聘系统: hr.pku.edu.cn/rczp/jxky",
+    "contact": "经济学院人事办公室 010-62751460",
+    "url": "https://hr.pku.edu.cn/rczp/jxky/aba345dfa9d040df8b64488f3af5b37a.htm",
+    "verified": true,
+    "announcement_links": [],
+    "college_url": ""
+  },
+  {
+    "university": "复旦大学",
+    "school": "经济学院",
+    "position": "助理教授 / 准聘副教授 (全职经济学各方向/数字经济/金融学)",
+    "city": "上海",
+    "country": "中国",
+    "ddl": "2026/12/16",
+    "ref_letters_separate": "是",
+    "apply_method": "招聘系统: zp.fudan.edu.cn 或邮箱申请 econ_recruit@fudan.edu.cn",
+    "contact": "经济学院人事科 021-65642720, econ_recruit@fudan.edu.cn",
+    "url": "https://econ.fudan.edu.cn/info/1134/46327.htm",
+    "verified": true,
+    "announcement_links": [],
+    "college_url": ""
+  },
+  {
+    "university": "中国人民大学",
+    "school": "经济学院",
+    "position": "教学科研岗 / 博士后研究人员 (政治经济学/西方经济学/世界经济)",
+    "city": "北京",
+    "country": "中国",
+    "ddl": "2026/12/31",
+    "ref_letters_separate": "否",
+    "apply_method": "中国人民大学人才招聘网: zhaopin.ruc.edu.cn",
+    "contact": "经济学院人事科 010-62511091, econhr@ruc.edu.cn",
+    "url": "https://econ.ruc.edu.cn/tzgg/index1.htm",
+    "verified": true,
+    "announcement_links": [],
+    "college_url": ""
+  },
+  {
+    "university": "南开大学",
+    "school": "经济学院",
+    "position": "教学科研中级/副高岗、青年学科带头人、博士后",
+    "city": "天津",
+    "country": "中国",
+    "ddl": "已截止",
+    "ref_letters_separate": "否",
+    "apply_method": "南开大学人才引进系统: yinjin.nankai.edu.cn / 公开招聘系统: zhaopin.nankai.edu.cn",
+    "contact": "刘老师 +86-22-23508981, ecojobs@nankai.edu.cn",
+    "url": "https://economics.nankai.edu.cn/2025/1211/c16001a586532/page.htm",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.nankai.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://economics.nankai.edu.cn/2025/1211/c16001a586532/page.htm"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "中山大学",
+    "school": "岭南学院",
+    "position": "助理教授 / 预聘副教授 / 博士后 (宏观/金融/应用经济)",
+    "city": "广州",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "是",
+    "apply_method": "邮箱投递: lnrecruit@mail.sysu.edu.cn",
+    "contact": "岭南学院人才招聘办公室 020-84112709",
+    "url": "https://lingnan.sysu.edu.cn/Recruitment",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rcb.sysu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://lingnan.sysu.edu.cn/Recruitment"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "厦门大学",
+    "school": "王亚南经济研究院 (WISE) / 经济学院",
+    "position": "助理教授 / 副教授 / 教授 (Tenure-Track 全职教师)",
+    "city": "厦门",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "是",
+    "apply_method": "在线招聘系统: https://econ-wise-recruitment.xmu.edu.cn",
+    "contact": "人事秘书 0592-2182991, recruit.wise.xmu@gmail.com",
+    "url": "https://wise.xmu.edu.cn/info/1811/193203.htm",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.xmu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://wise.xmu.edu.cn/info/1811/193203.htm"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "华中科技大学",
+    "school": "经济学院",
+    "position": "专任教师岗 / 助理教授 (数字经济/科技金融/大数据)",
+    "city": "武汉",
+    "country": "中国",
+    "ddl": "招满即止",
+    "ref_letters_separate": "否",
+    "apply_method": "学校人才招聘网: hr.hust.edu.cn 及邮箱: jjxy@hust.edu.cn",
+    "contact": "李老师 027-87543251, jjxy@hust.edu.cn",
+    "url": "http://eco.hust.edu.cn/info/1038/13404.htm",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://employment.hust.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "http://eco.hust.edu.cn/info/1038/13404.htm"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "对外经济贸易大学",
+    "school": "经济学院",
+    "position": "专职教师岗 (微观/宏观/计量/数字经济/国际贸易)",
+    "city": "北京",
+    "country": "中国",
+    "ddl": "招满即止",
+    "ref_letters_separate": "否",
+    "apply_method": "招聘系统: zhaopin.uibe.edu.cn",
+    "contact": "经济学院办公室 010-64493322",
+    "url": "https://soe.uibe.edu.cn/tzgg/47296b8805ba4b9da52698a17b7fac3d.htm",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://hr.uibe.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://soe.uibe.edu.cn/tzgg/47296b8805ba4b9da52698a17b7fac3d.htm"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "山东大学",
+    "school": "经济学院",
+    "position": "教学科研岗 (反垄断与竞争政策/金融学/国际投资与贸易)",
+    "city": "济南",
+    "country": "中国",
+    "ddl": "2026/12/31",
+    "ref_letters_separate": "否",
+    "apply_method": "山东大学人事部招聘系统及邮箱: econ@sdu.edu.cn",
+    "contact": "韩老师 0531-88364894, econ@sdu.edu.cn",
+    "url": "https://www.econ.sdu.edu.cn/info/1284/11073.htm",
+    "verified": true,
+    "announcement_links": [],
+    "college_url": ""
+  },
+  {
+    "university": "江西财经大学",
+    "school": "经济学院 / 财税与公共管理学院",
+    "position": "全职专任教师 / 学科带头人 / 优秀博士",
+    "city": "南昌",
+    "country": "中国",
+    "ddl": "本批次已满额公示 · 待2027批次公布",
+    "ref_letters_separate": "否",
+    "apply_method": "江西财经大学人才招聘系统: rsc.jxufe.edu.cn",
+    "contact": "人事处 0791-83816614, jxursc@163.com",
+    "url": "https://mrsc.jxufe.edu.cn/news-show-1555.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://mrsc.jxufe.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://mrsc.jxufe.edu.cn/news-show-1555.html"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "首都经济贸易大学",
+    "school": "统计与数据科学学院 / 国际经济管理学院",
+    "position": "Global Professor / 教学科研助理教授",
+    "city": "北京",
+    "country": "中国",
+    "ddl": "2026/11/30",
+    "ref_letters_separate": "否",
+    "apply_method": "招聘系统: zhaopin.cueb.edu.cn",
+    "contact": "学院人事科 010-83952296",
+    "url": "https://tjx.cueb.edu.cn/tzgg/74c647a845b94e309e401cc06052f04a.htm",
+    "verified": true,
+    "announcement_links": [],
+    "college_url": ""
+  },
+  {
+    "university": "中南民族大学",
+    "school": "经济学院",
+    "position": "专任教师岗 (理论经济学/应用经济学/统计学优秀博士)",
+    "city": "武汉",
+    "country": "中国",
+    "ddl": "本批次已满额公示 · 待2027批次公布",
+    "ref_letters_separate": "否",
+    "apply_method": "人才招聘系统: rczp.scuec.edu.cn 及邮箱: 2011061@mail.scuec.edu.cn",
+    "contact": "王老师 027-67842959, 2011061@mail.scuec.edu.cn",
+    "url": "https://www.scuec.edu.cn/economics/info/1045/3160.htm",
+    "verified": true,
+    "announcement_links": [],
+    "college_url": ""
+  },
+  {
+    "university": "杭州电子科技大学",
+    "school": "经济学院",
+    "position": "专任教师 / 高层次引进人才 (理论经济学/应用经济学/数字经济)",
+    "city": "杭州",
+    "country": "中国",
+    "ddl": "招满即止 (常年滚动引进)",
+    "ref_letters_separate": "否",
+    "apply_method": "学校招聘网: renshi.hdu.edu.cn 及邮箱: jjxy@hdu.edu.cn",
+    "contact": "申老师 0571-86919191, jjxy@hdu.edu.cn",
+    "url": "https://renshi.hdu.edu.cn/2026/1021/c13762a301810/page.htm",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://renshi.hdu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://renshi.hdu.edu.cn/2026/1021/c13762a301810/page.htm"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "深圳大学",
+    "school": "经济学院",
+    "position": "普通预长聘教师岗 (助理教授/副教授)",
+    "city": "深圳",
+    "country": "中国",
+    "ddl": "已截止 (往期: 2026/10/08) · 待2027新简章",
+    "ref_letters_separate": "否",
+    "apply_method": "深圳大学人才招聘平台: zp.szu.edu.cn",
+    "contact": "董老师 0755-26534992, dyy@szu.edu.cn",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/435339.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "高校人才网经院公告",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/435339.html"
+      },
+      {
+        "label": "人事处官方直达",
+        "url": "http://zp.szu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "重庆工商大学",
+    "school": "经济学院 / 财政金融学院",
+    "position": "教学科研岗 / 青年学者 / 博士后 (应用经济学/理论经济学)",
+    "city": "重庆",
+    "country": "中国",
+    "ddl": "已截止 (往期: 2026/03/26) · 待2027新简章",
+    "ref_letters_separate": "否",
+    "apply_method": "重庆工商大学人才招聘系统: rsc2014.ctbu.edu.cn",
+    "contact": "人事处 023-62769245, rsc@ctbu.edu.cn",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/388550.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "高校人才网诚聘英才简章",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/388550.html"
+      },
+      {
+        "label": "人事处官方直达",
+        "url": "https://ctbu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "安徽财经大学",
+    "school": "经济学院 / 金融学院 / 国际经济贸易学院",
+    "position": "公开招聘高层次人才与优秀博士岗",
+    "city": "蚌埠",
+    "country": "中国",
+    "ddl": "已截止 (往期: 2026/08/13) · 待2027新简章",
+    "ref_letters_separate": "否",
+    "apply_method": "安徽财经大学招聘系统: zp.aufe.edu.cn",
+    "contact": "人事处 0552-3171169, acrsc@163.com",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/423022.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "高校人才网高层次简章",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/423022.html"
+      },
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.aufe.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "青岛大学",
+    "school": "经济学院",
+    "position": "助理教授 / 教学科研岗 / 博士后 (应用经济/金融/国贸)",
+    "city": "青岛",
+    "country": "中国",
+    "ddl": "招满即止 (滚动考核)",
+    "ref_letters_separate": "否",
+    "apply_method": "青岛大学招聘平台: qdu.edu.cn 及邮箱: qddxjjxy@163.com",
+    "contact": "院办 0532-85953181, qddxjjxy@163.com",
+    "url": "https://rlzy.qdu.edu.cn/info/1003/2442.htm",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rlzy.qdu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "济南大学",
+    "school": "商学院 / 经济学系",
+    "position": "专任教师岗 / 高层次青年学者 (产业经济/金融学)",
+    "city": "济南",
+    "country": "中国",
+    "ddl": "2026/12/31",
+    "ref_letters_separate": "否",
+    "apply_method": "济南大学人事处招聘系统: ujn.edu.cn",
+    "contact": "商学院人事办 0531-82765952",
+    "url": "https://www.ujn.edu.cn/info/1051/340203.htm",
+    "verified": true,
+    "announcement_links": [],
+    "college_url": ""
+  },
+  {
+    "university": "山东师范大学",
+    "school": "经济学院 / 商学院",
+    "position": "专任教师岗 (应用经济学/金融学/数量经济学)",
+    "city": "济南",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "山东师范大学人事处招聘网: rsc.sdnu.edu.cn",
+    "contact": "人事处 0531-86180036",
+    "url": "https://rsc.sdnu.edu.cn/info/1004/5653.htm",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "http://www.rsc.sdnu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "德州学院",
+    "school": "经济管理学院",
+    "position": "专任教师岗 / 优秀博士引进 (经济学/国际经贸/金融)",
+    "city": "德州",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "德州学院人事处招聘系统及邮箱: dzxyrczp@163.com",
+    "contact": "经济管理学院 0534-8985871",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/380065.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.dzu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "潍坊学院",
+    "school": "经济管理学院",
+    "position": "专任教师岗 / 高层次人才引进 (经济学/金融工程/电商)",
+    "city": "潍坊",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "潍坊学院招聘系统及邮箱投递",
+    "contact": "人事处 0536-8785157",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/379041.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.wfu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "泰山学院",
+    "school": "经济管理学院",
+    "position": "专任教师岗 / 博士引进 (应用经济/金融学/财税)",
+    "city": "泰安",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "泰山学院人事处招聘系统: tsrsc@tsu.edu.cn",
+    "contact": "院办 0538-6715128",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/403099.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.tsu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "山东航空学院 (原滨州学院)",
+    "school": "经济管理学院",
+    "position": "教学科研专任教师 / 博士引进 (航空经济/区域经济/金融)",
+    "city": "滨州",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "学校人才招聘系统及邮箱: bzxyrsc@163.com",
+    "contact": "人事处 0543-3190031",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/379335.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.bzu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "菏泽学院",
+    "school": "经济管理学院",
+    "position": "高层次人才引进 / 专任教师 (产业经济/金融/会计)",
+    "city": "菏泽",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "菏泽学院人事处邮箱: hzxyrsc@163.com",
+    "contact": "人事处 0530-5525942",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/441777.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.hezeu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "枣庄学院",
+    "school": "经济与管理学院",
+    "position": "专任教师岗 / 中高级人才 (经济学/国际商务/金融)",
+    "city": "枣庄",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "枣庄学院人事处网站: zzxyrsc@163.com",
+    "contact": "人事处 0632-3786062",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/445359.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.uzz.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "济宁学院",
+    "school": "经济与管理学院",
+    "position": "专任教师 / 学术骨干 (经济学/国际贸易/金融工程)",
+    "city": "济宁",
+    "country": "中国",
+    "ddl": "2026/12/31",
+    "ref_letters_separate": "否",
+    "apply_method": "济宁学院人才引进系统: jnxyrczp@163.com",
+    "contact": "人事处 0537-3196046",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/440252.html",
+    "verified": true,
+    "announcement_links": [],
+    "college_url": ""
+  },
+  {
+    "university": "郑州大学",
+    "school": "商学院",
+    "position": "青年特聘教授 / 助理教授 / 博士后 (应用经济/理论经济)",
+    "city": "郑州",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "郑州大学人才招聘系统: rsc.zzu.edu.cn",
+    "contact": "商学院人才办 0371-67781198",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/302815.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://rsc.zzu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "河南财政金融学院",
+    "school": "经济与贸易学院 / 金融学院",
+    "position": "博士高层次人才专任教师 (经济学/财政学/金融学)",
+    "city": "郑州",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "河南财政金融学院人事处: rsc@hafu.edu.cn",
+    "contact": "人事处 0371-69303728",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/402610.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.hafu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "南阳师范学院",
+    "school": "经济与管理学院",
+    "position": "优秀博士专任教师 (理论经济学/应用经济学/管理学)",
+    "city": "南阳",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "南阳师院人事处邮箱: nyszhaopin@163.com",
+    "contact": "院办 0377-63513710",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/386682.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "学校主网直达",
+        "url": "https://www.nynu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "河北经贸大学",
+    "school": "经济学院 / 金融学院 / 经管类学院",
+    "position": "博士公开选聘专任教师 (应用经济/数字经济/金融学)",
+    "city": "石家庄",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "河北经贸大学选聘系统: hueb.edu.cn",
+    "contact": "人事处 0311-87655617",
+    "url": "https://www.hueb.edu.cn/info/1068/29171.htm",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.hueb.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "河北工业大学",
+    "school": "经济管理学院",
+    "position": "元光学者 / 助理教授 / 教学科研岗 (应用经济/管科)",
+    "city": "天津",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "河北工大经管学院人才招聘系统: sem.hebut.edu.cn",
+    "contact": "学院人事科 022-60435131",
+    "url": "https://sem.hebut.edu.cn/rczp/index.htm",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.hebut.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://sem.hebut.edu.cn/rczp/index.htm"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "河北金融学院",
+    "school": "金融与投资学院 / 经济贸易学院 / 会计学院",
+    "position": "公开选聘专任教师 (金融学/经济学/保险财政) 事业编",
+    "city": "保定",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "河北金融学院选聘系统: rsc@hbfu.edu.cn",
+    "contact": "人事处 0312-3338059",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/383635.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.hbfu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "安徽大学",
+    "school": "经济学院",
+    "position": "博士后科研人员 / 教学科研专任教师 (数字金融/计量经济)",
+    "city": "合肥",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "安徽大学人事处: rsc.ahu.edu.cn 及邮箱投递",
+    "contact": "经济学院办 0551-65108502",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/439421.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.ahu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "合肥工业大学",
+    "school": "经济学院",
+    "position": "教学科研专任教师 / 助理研究员 (国际经贸/数量经济)",
+    "city": "合肥",
+    "country": "中国",
+    "ddl": "已截止 (往期: 2026/07/16) · 待2027新简章",
+    "ref_letters_separate": "否",
+    "apply_method": "合肥工大人事处: rsc.hfut.edu.cn 及学院邮箱",
+    "contact": "院办 0551-63831811",
+    "url": "http://jjxy.hfut.edu.cn/2026/0701/c10404a322098/page.htm",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://rsc.hfut.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "http://jjxy.hfut.edu.cn/2026/0701/c10404a322098/page.htm"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "铜陵学院",
+    "school": "经济学院 / 会计学院 / 金融学院",
+    "position": "公开招聘高层次人才专任教师 (应用经济/金融/会计)",
+    "city": "铜陵",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "铜陵学院招聘系统: tlxyrsc@163.com",
+    "contact": "人事处 0562-5881979",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/403636.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.tlu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "滁州学院",
+    "school": "经济与管理学院",
+    "position": "高层次人才专任教师引进 (经济学/金融学/电子商务)",
+    "city": "滁州",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "滁州学院招聘系统: chzursc@163.com",
+    "contact": "人事处 0550-3518055",
+    "url": "https://www.gaoxiaojob.com/announcement/detail/387637.html",
+    "verified": true,
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.chzu.edu.cn/"
+      }
+    ],
+    "college_url": ""
+  },
+  {
+    "university": "北京大学",
+    "school": "经济学院 (School of Economics)",
+    "position": "助理教授 / 教学科研岗 (微观/宏观/计量/数字经济/财政学)",
+    "city": "北京",
+    "country": "中国",
+    "ddl": "2026/12/31",
+    "ref_letters_separate": "否",
+    "apply_method": "北京大学人才招聘系统: hr.pku.edu.cn/rczp/jxky",
+    "contact": "经济学院人事办公室 010-62751460",
+    "url": "https://hr.pku.edu.cn/",
+    "verified": true,
+    "province": "北京",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://hr.pku.edu.cn/rczp/jxky/aba345dfa9d040df8b64488f3af5b37a.htm"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://hr.pku.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478333"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477790"
+      }
+    ],
+    "college_url": "https://www.pku.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://hr.pku.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478333"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477790"
+      }
+    ]
+  },
+  {
+    "university": "复旦大学",
+    "school": "经济学院 (School of Economics)",
+    "position": "助理教授 / 准聘副教授 (全职经济学各方向/数字经济/金融学)",
+    "city": "上海",
+    "country": "中国",
+    "ddl": "2026/12/16",
+    "ref_letters_separate": "是",
+    "apply_method": "招聘系统: zp.fudan.edu.cn 或邮箱申请 econ_recruit@fudan.edu.cn",
+    "contact": "经济学院人事科 021-65642720, econ_recruit@fudan.edu.cn",
+    "url": "https://hr.fudan.edu.cn/",
+    "verified": true,
+    "province": "上海",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://econ.fudan.edu.cn/info/1134/46327.htm"
+      }
+    ],
+    "college_url": "https://www.fudan.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://hr.fudan.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://econ.fudan.edu.cn/info/1134/46327.htm"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477852"
+      }
+    ]
+  },
+  {
+    "university": "中国人民大学",
+    "school": "经济学院 (School of Economics)",
+    "position": "教学科研岗 / 博士后研究人员 (政治经济学/西方经济学/世界经济)",
+    "city": "北京",
+    "country": "中国",
+    "ddl": "2026/12/31",
+    "ref_letters_separate": "否",
+    "apply_method": "中国人民大学人才招聘网: zhaopin.ruc.edu.cn",
+    "contact": "经济学院人事科 010-62511091, econhr@ruc.edu.cn",
+    "url": "http://hr.ruc.edu.cn/",
+    "verified": true,
+    "province": "北京",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://econ.ruc.edu.cn/tzgg/index1.htm"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478528"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477926"
+      }
+    ],
+    "college_url": "https://www.ruc.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://hr.ruc.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478528"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477926"
+      }
+    ]
+  },
+  {
+    "university": "山东大学",
+    "school": "经济学院 / 经济研究院",
+    "position": "齐鲁青年学者 / 专任教学科研岗 (理论经济学/应用经济学/金融学)",
+    "city": "济南",
+    "country": "中国",
+    "ddl": "招满即止 (滚动考核)",
+    "ref_letters_separate": "否",
+    "apply_method": "山东大学人事部招聘系统及邮箱: econ@sdu.edu.cn",
+    "contact": "韩老师 0531-88364894, econ@sdu.edu.cn",
+    "url": "https://www.rsc.sdu.edu.cn/",
+    "verified": true,
+    "province": "山东",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.econ.sdu.edu.cn/"
+      }
+    ],
+    "college_url": "https://www.econ.sdu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://www.rsc.sdu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "首都经济贸易大学",
+    "school": "国际经济管理研究院 (ISEM)",
+    "position": "Global Professor / 教学科研助理教授",
+    "city": "北京",
+    "country": "中国",
+    "ddl": "2026/11/30",
+    "ref_letters_separate": "否",
+    "apply_method": "招聘系统: zhaopin.cueb.edu.cn",
+    "contact": "学院人事科 010-83952296",
+    "url": "https://rsc.cueb.edu.cn/",
+    "verified": true,
+    "province": "北京",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://tjx.cueb.edu.cn/tzgg/74c647a845b94e309e401cc06052f04a.htm"
+      }
+    ],
+    "college_url": "https://tjx.cueb.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.cueb.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://tjx.cueb.edu.cn/tzgg/74c647a845b94e309e401cc06052f04a.htm"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listings?q=eNplkEFLBDEMhf9LziuUET3MdUEURLyLlGwbx2o2HdLOLMMw_91UdvDgLf3y8l7SFZ5TqUmG8pD1DP0KSTyGmmaCHhwc4JuWS9boC6GGT4PGCplcIgv0MjEf4It4L1MpU5vsXFx3f-M602ZNQxLkp3-dkFwnqbp4peHX7G2FvQR36_4U9j4-vrTcipVeNc9JQvNCZtjejeNM0X9kjqRlXyWgxBRtwJegeD4x7R2lQFJ9Fl52xNdf8HYqqT-1zCTG6tQu9WjpPI5G79piIw5Xt237AdNcIm0Q"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478355"
+      }
+    ]
+  },
+  {
+    "university": "北京工商大学",
+    "school": "经济学院",
+    "position": "专任教师岗 (应用经济学/理论经济学/数字经济)",
+    "city": "北京",
+    "country": "中国",
+    "ddl": "已截止 (往期: 2026/03/01) · 待2027新简章",
+    "ref_letters_separate": "否",
+    "apply_method": "北京工商大学招聘网: hr.btbu.edu.cn",
+    "contact": "人事处 010-68984422, rsc@pub.btbu.edu.cn",
+    "url": "https://rsc.btbu.edu.cn/",
+    "verified": true,
+    "province": "北京",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://hr.btbu.edu.cn/xwzp/tzgg1/1c9f1a59ccec4221bbe62eb8c2d52fda.htm"
+      }
+    ],
+    "college_url": "https://www.btbu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.btbu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://hr.btbu.edu.cn/xwzp/tzgg1/1c9f1a59ccec4221bbe62eb8c2d52fda.htm"
+      }
+    ]
+  },
+  {
+    "university": "山东工商学院",
+    "school": "经济学院 / 金融学院 / 管理学院",
+    "position": "经济学/金融学高层次人才与青年博士教师 (省属事业单位编制)",
+    "city": "烟台",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "学校招聘网: rsc.sdtbu.edu.cn 及邮箱投递",
+    "contact": "人事处 0535-6905204, zhaopin@sdtbu.edu.cn",
+    "url": "https://rsc.sdtbu.edu.cn/",
+    "verified": true,
+    "province": "山东",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.sdtbu.edu.cn/"
+      }
+    ],
+    "college_url": "https://www.sdtbu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网公开招聘简章",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/399708.html"
+      },
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.sdtbu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "济南大学",
+    "school": "经济学院",
+    "position": "专任教师 / 高层次人才引进 (应用经济学/产业经济/金融学)",
+    "city": "济南",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "济南大学人事处招聘系统: ujn.edu.cn",
+    "contact": "商学院人事办 0531-82765952",
+    "url": "https://rsc.ujn.edu.cn/",
+    "verified": true,
+    "province": "山东",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.ujn.edu.cn/"
+      }
+    ],
+    "college_url": "https://www.ujn.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.ujn.edu.cn/"
+      },
+      {
+        "label": "往期简章参考",
+        "url": "https://www.ujn.edu.cn/info/1051/340203.htm"
+      }
+    ]
+  },
+  {
+    "university": "济宁学院",
+    "school": "经济与管理系",
+    "position": "全额事业编制博士专任教师 (应用经济学/金融)",
+    "city": "济宁",
+    "country": "中国",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "ref_letters_separate": "否",
+    "apply_method": "济宁学院人才引进系统: jnxyrczp@163.com",
+    "contact": "人事处 0537-3196046",
+    "url": "https://rsc.jnxy.edu.cn/",
+    "verified": true,
+    "province": "山东",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.jnxy.edu.cn/"
+      }
+    ],
+    "college_url": "https://www.jnxy.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.jnxy.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "山东航空学院",
+    "school": "经济管理学院",
+    "province": "山东",
+    "country": "中国",
+    "position": "博士专任教师 (航空经济/产业经济/金融学)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.bzu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.bzu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.bzu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.bzu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "香港中文大学",
+    "school": "经管学院 (School of Management and Economics)",
+    "province": "广东",
+    "country": "中国",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "2027/01/31",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://sme.cuhk.edu.cn/en"
+      }
+    ],
+    "url": "https://sme.cuhk.edu.cn/en",
+    "raw_ddl": "2027/01/31",
+    "college_url": "https://sme.cuhk.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官网直达",
+        "url": "https://sme.cuhk.edu.cn/en"
+      }
+    ]
+  },
+  {
+    "university": "香港科技大学",
+    "school": "Economics",
+    "province": "香港",
+    "country": "中国",
+    "position": "Assistant, Associate, or Full Professor",
+    "ddl": "2026/11/22",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477656"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477656",
+    "raw_ddl": "2026/11/22",
+    "is_conference": false,
+    "college_url": "https://www.hkust.edu.hk/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477656"
+      }
+    ]
+  },
+  {
+    "university": "西南财经大学",
+    "school": "智能经济与管理科学中心 / 经济学院",
+    "province": "四川",
+    "country": "中国",
+    "position": "助理教授 / 教学科研岗 / 博士后",
+    "ddl": "2026/12/15",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478573"
+      }
+    ],
+    "url": "https://rsc.swufe.edu.cn/",
+    "raw_ddl": "2026/12/15 [2026-2027全球Job Market正开放]",
+    "is_conference": false,
+    "college_url": "https://www.swufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.swufe.edu.cn/"
+      },
+      {
+        "label": "高校人才网专区",
+        "url": "https://www.gaoxiaojob.com/company/detail/21204.html"
+      },
+      {
+        "label": "高校人才网博后公告",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/389021.html"
+      },
+      {
+        "label": "微信官方招聘推文",
+        "url": "https://mp.weixin.qq.com/s/w2NZLPUDDSp-jCjhtUVLSg"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478573"
+      }
+    ]
+  },
+  {
+    "university": "华北电力大学",
+    "school": "经济管理系",
+    "province": "北京",
+    "country": "中国",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "2026/11/30",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.ncepu.edu.cn/"
+      }
+    ],
+    "url": "https://www.ncepu.edu.cn/",
+    "raw_ddl": "2026/11/30 [2026-2027全球Job Market正开放]",
+    "college_url": "https://www.ncepu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官方招聘专栏",
+        "url": "https://www.ncepu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "武汉大学",
+    "school": "经济与管理学院 / 弘毅学堂",
+    "province": "湖北",
+    "country": "中国",
+    "position": "Full-Time, Tenure-Track / Tenured Positions",
+    "ddl": "2026/11/10",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478087"
+      }
+    ],
+    "url": "https://rsb.whu.edu.cn/",
+    "raw_ddl": "2026/11/10",
+    "is_conference": false,
+    "college_url": "https://ems.whu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsb.whu.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478087"
+      }
+    ]
+  },
+  {
+    "university": "对外经济贸易大学",
+    "school": "国际经济贸易学院",
+    "province": "北京",
+    "country": "中国",
+    "position": "Assistant/Associate and Full Professor in Economics",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478415"
+      }
+    ],
+    "url": "http://hr.uibe.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "is_conference": false,
+    "college_url": "http://www.uibe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://hr.uibe.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478415"
+      }
+    ]
+  },
+  {
+    "university": "浙江大学",
+    "school": "经济学院",
+    "province": "浙江",
+    "country": "中国",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "2026/11/22",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "http://www.cec.zju.edu.cn/"
+      }
+    ],
+    "url": "https://hr.zju.edu.cn/",
+    "raw_ddl": "2026/11/22",
+    "college_url": "http://www.cec.zju.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://hr.zju.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "北师香港浸会大学",
+    "school": "商学院 (Business School)",
+    "province": "广东",
+    "country": "中国",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "Open till ",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://hro.bnbu.edu.cn/Job_Opportunities_/Job_Vacancy/Academic_Positions.htm"
+      }
+    ],
+    "url": "https://hro.bnbu.edu.cn/Job_Opportunities_/Job_Vacancy/Academic_Positions.htm",
+    "raw_ddl": "Open till filled",
+    "college_url": "https://hro.bnbu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官网直达",
+        "url": "https://hro.bnbu.edu.cn/Job_Opportunities_/Job_Vacancy/Academic_Positions.htm"
+      }
+    ]
+  },
+  {
+    "university": "暨南大学",
+    "school": "经济与社会研究院 (IESR)",
+    "province": "广东",
+    "country": "中国",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "2026/12/01",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://iesr.jnu.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477972"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478202"
+      }
+    ],
+    "url": "https://www.jnu.edu.cn/",
+    "raw_ddl": "2026/12/01 [2026-2027全球Job Market正开放]",
+    "college_url": "https://www.jnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网经管专区",
+        "url": "https://www.gaoxiaojob.com/company/detail/76714.html"
+      },
+      {
+        "label": "产业经济研究院简章",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/399142.html"
+      },
+      {
+        "label": "学校官方主站",
+        "url": "https://www.jnu.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477972"
+      }
+    ]
+  },
+  {
+    "university": "中国人民大学",
+    "school": "劳动人事学院 (School of Labor & HR)",
+    "province": "北京",
+    "country": "中国",
+    "position": "Labor Economics",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478250"
+      }
+    ],
+    "url": "http://hr.ruc.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "is_conference": false,
+    "college_url": "https://www.ruc.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://hr.ruc.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478250"
+      }
+    ]
+  },
+  {
+    "university": "西南财经大学",
+    "school": "经济与管理研究院 (RIEM)",
+    "province": "四川",
+    "country": "中国",
+    "position": "助理教授 / 准聘副教授 (微观/宏观/计量/金融/劳动)",
+    "ddl": "2026/11/20",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477954"
+      }
+    ],
+    "url": "https://rsc.swufe.edu.cn/",
+    "raw_ddl": "2026/11/20",
+    "is_conference": false,
+    "college_url": "https://www.swufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.swufe.edu.cn/"
+      },
+      {
+        "label": "高校人才网专区",
+        "url": "https://www.gaoxiaojob.com/company/detail/21204.html"
+      },
+      {
+        "label": "高校人才网博后公告",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/389021.html"
+      },
+      {
+        "label": "微信官方招聘推文",
+        "url": "https://mp.weixin.qq.com/s/w2NZLPUDDSp-jCjhtUVLSg"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478573"
+      }
+    ]
+  },
+  {
+    "university": "上海财经大学",
+    "school": "Dishui Lake Advanced Finance Institute (DAFI)",
+    "province": "上海",
+    "country": "中国",
+    "position": "Finance and Economics",
+    "ddl": "2027/12/31",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478009"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478009",
+    "raw_ddl": "2027/12/31 (rolling basis)",
+    "is_conference": false,
+    "college_url": "https://www.sufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478009"
+      }
+    ]
+  },
+  {
+    "university": "四川大学",
+    "school": "经济学院",
+    "province": "四川",
+    "country": "中国",
+    "position": "Associate Researcher or Researcher;Postdoc",
+    "ddl": "2026/12/10",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478534"
+      }
+    ],
+    "url": "https://rsc.scu.edu.cn/",
+    "raw_ddl": "2026/12/10",
+    "is_conference": false,
+    "college_url": "https://www.scu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网商学院简章",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/395802.html"
+      },
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.scu.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478534"
+      }
+    ]
+  },
+  {
+    "university": "香港科技大学 (广州)",
+    "school": "社会枢纽金融科技学域 (Society Hub / FinTech)",
+    "province": "广东",
+    "country": "中国",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "2026/11/20",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://hkust-gz.edu.cn/"
+      }
+    ],
+    "url": "https://hkust-gz.edu.cn/",
+    "raw_ddl": "2026/11/20",
+    "college_url": "https://hkust-gz.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官方招聘专栏",
+        "url": "https://hkust-gz.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "温州肯恩大学",
+    "school": "College of Business and Public Management",
+    "province": "浙江",
+    "country": "中国",
+    "position": "Economics",
+    "ddl": "2027/05/31",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478216"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478216",
+    "raw_ddl": "2027/05/31 (rolling)",
+    "is_conference": false,
+    "college_url": "https://www.wku.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478216"
+      }
+    ]
+  },
+  {
+    "university": "华东理工大学",
+    "school": "商学院",
+    "province": "上海",
+    "country": "中国",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "2027/01/31",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://bs.ecust.edu.cn/"
+      }
+    ],
+    "url": "https://bs.ecust.edu.cn/",
+    "raw_ddl": "2027/12/15",
+    "college_url": "https://bs.ecust.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官方招聘专栏",
+        "url": "https://bs.ecust.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "中南财经政法大学",
+    "school": "经济学院",
+    "province": "湖北",
+    "country": "中国",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "2026/12/10",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://jjxy.zuel.edu.cn/"
+      }
+    ],
+    "url": "http://rsb.zuel.edu.cn/",
+    "raw_ddl": "2026/12/10",
+    "college_url": "https://jjxy.zuel.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://rsb.zuel.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "西安交通大学",
+    "school": "金禾经济研究中心",
+    "province": "陕西",
+    "country": "中国",
+    "position": "Assistant/Associate/Professor in Economics",
+    "ddl": "2027/02/28",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478478"
+      }
+    ],
+    "url": "http://hr.xjtu.edu.cn/",
+    "raw_ddl": "2027/02/28",
+    "is_conference": false,
+    "college_url": "http://www.xjtu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://hr.xjtu.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478478"
+      }
+    ]
+  },
+  {
+    "university": "上海财经大学",
+    "school": "School of Economics",
+    "province": "上海",
+    "country": "中国",
+    "position": "Assistant, Associate or Full Professor",
+    "ddl": "2026/12/01",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478293"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478293",
+    "raw_ddl": "2026/12/01 [2026-2027全球Job Market正开放]",
+    "is_conference": false,
+    "college_url": "https://www.sufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478293"
+      }
+    ]
+  },
+  {
+    "university": "华东师范大学",
+    "school": "经济与管理学院",
+    "province": "上海",
+    "country": "中国",
+    "position": "Assistant/ Associate Professor",
+    "ddl": "2026/11/25",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478556"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478556",
+    "raw_ddl": "2026/11/25",
+    "is_conference": false,
+    "college_url": "https://www.ecnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478556"
+      }
+    ]
+  },
+  {
+    "university": "中央财经大学",
+    "school": "金融学院",
+    "province": "北京",
+    "country": "中国",
+    "position": "Assistant Professor, Associate Professor, Full Professor (Tenure-tracked)",
+    "ddl": "2027/01/15",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478531"
+      }
+    ],
+    "url": "http://www.cufe.edu.cn/",
+    "raw_ddl": "2027/01/15",
+    "is_conference": false,
+    "college_url": "http://www.cufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://www.cufe.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478531"
+      }
+    ]
+  },
+  {
+    "university": "上海纽约大学",
+    "school": "Business",
+    "province": "上海",
+    "country": "中国",
+    "position": "Finance",
+    "ddl": "2026/11/20",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478129"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478129",
+    "raw_ddl": "2026/11/20",
+    "is_conference": false,
+    "college_url": "https://shanghai.nyu.edu/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478129"
+      }
+    ]
+  },
+  {
+    "university": "同济大学",
+    "school": "School of Economics and Management",
+    "province": "上海",
+    "country": "中国",
+    "position": "Assistant, Associate and Full Professor",
+    "ddl": "2026/11/30",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478372"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478372",
+    "raw_ddl": "2026/11/30 [2026-2027全球Job Market正开放]",
+    "is_conference": false,
+    "college_url": "https://www.tongji.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478372"
+      }
+    ]
+  },
+  {
+    "university": "东华大学",
+    "school": "Glorious Sun School of Economics and Management (GSSEM)",
+    "province": "上海",
+    "country": "中国",
+    "position": "Faculty Recruitment",
+    "ddl": "2027/01/01",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478214"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478214",
+    "raw_ddl": "2027/01/01",
+    "is_conference": false,
+    "college_url": "https://www.dhu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478214"
+      }
+    ]
+  },
+  {
+    "university": "辽宁大学",
+    "school": "经济学部 (经济学院)",
+    "province": "辽宁",
+    "country": "中国",
+    "position": "Assistant Professor/Associate Professor/Full Professor",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478466"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478466",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "is_conference": false,
+    "college_url": "https://www.lnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478466"
+      }
+    ]
+  },
+  {
+    "university": "湖南大学",
+    "school": "经济与贸易学院",
+    "province": "湖南",
+    "country": "中国",
+    "position": "Assistant/Associate/Full Professor",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478275"
+      }
+    ],
+    "url": "http://rsc.hnu.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "is_conference": false,
+    "college_url": "https://ce.hnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://rsc.hnu.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478275"
+      }
+    ]
+  },
+  {
+    "university": "浙江财经大学",
+    "school": "财政税务学院",
+    "province": "浙江",
+    "country": "中国",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "2027/01/31",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://cz.zufe.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.zufe.edu.cn/",
+    "raw_ddl": "2027/01/31",
+    "college_url": "https://cz.zufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.zufe.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "宁波诺丁汉大学",
+    "school": "诺丁汉商学院 (金融与经济学系)",
+    "province": "浙江",
+    "country": "中国",
+    "position": "Assistant Professors in Economics",
+    "ddl": "2026/12/06",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478491"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478491",
+    "raw_ddl": "2026/12/06",
+    "is_conference": false,
+    "college_url": "https://www.nottingham.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478491"
+      }
+    ]
+  },
+  {
+    "university": "温州商学院",
+    "school": "管理学院",
+    "province": "浙江",
+    "country": "中国",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "2026/12/30",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "http://hrs.wzbc.edu.cn:82/zftal-hrm"
+      }
+    ],
+    "url": "http://hrs.wzbc.edu.cn:82/zftal-hrm",
+    "raw_ddl": "2026/12/30",
+    "college_url": "http://hrs.wzbc.edu.cn:82/",
+    "announcement_links": [
+      {
+        "label": "官网直达",
+        "url": "http://hrs.wzbc.edu.cn:82/zftal-hrm"
+      }
+    ]
+  },
+  {
+    "university": "中欧国际工商学院",
+    "school": "Economics and Decision Sciences",
+    "province": "上海",
+    "country": "中国",
+    "position": "Faculty Positions (Open Rank) in Economics at CEIBS",
+    "ddl": "2027/01/31",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477872"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477872",
+    "raw_ddl": "2027/01/31",
+    "is_conference": false,
+    "college_url": "https://www.ceibs.edu/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477872"
+      }
+    ]
+  },
+  {
+    "university": "华东理工大学",
+    "school": "School of Business",
+    "province": "上海",
+    "country": "中国",
+    "position": "Department of Economics",
+    "ddl": "2027/01/31",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478052"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478052",
+    "raw_ddl": "2027/01/31",
+    "is_conference": false,
+    "college_url": "https://www.ecust.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478052"
+      }
+    ]
+  },
+  {
+    "university": "昆山杜克大学",
+    "school": "Social Sciences",
+    "province": "江苏",
+    "country": "中国",
+    "position": "Faculty Position in Applied Economics",
+    "ddl": "2026/10/12",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477763"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477764"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477763",
+    "raw_ddl": "2026/10/12",
+    "is_conference": false,
+    "college_url": "https://dukekunshan.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477763"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477764"
+      }
+    ]
+  },
+  {
+    "university": "中国科学院",
+    "school": "The AMSS Center for Forecasting Science",
+    "province": "北京",
+    "country": "中国",
+    "position": "Data Science, Economics, Finance, Management, and Statistics",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478437"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478437",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "is_conference": false,
+    "college_url": "https://www.cas.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478437"
+      }
+    ]
+  },
+  {
+    "university": "昆山杜克大学",
+    "school": "经济学院 / 经管学科",
+    "province": "江苏",
+    "country": "中国",
+    "position": "Faculty Position in Economics (Teaching Stream)",
+    "ddl": "2026/10/12",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477765"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477765",
+    "raw_ddl": "2026/10/12",
+    "is_conference": false,
+    "college_url": "https://dukekunshan.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477765"
+      }
+    ]
+  },
+  {
+    "university": "长江商学院",
+    "school": "Economics",
+    "province": "北京",
+    "country": "中国",
+    "position": "Assistant Professor in Economics",
+    "ddl": "2027/04/30",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478532"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478532",
+    "raw_ddl": "2027/04/30",
+    "is_conference": false,
+    "college_url": "https://www.ckgsb.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478532"
+      }
+    ]
+  },
+  {
+    "university": "戴尔豪斯大学",
+    "school": "Science",
+    "province": "加拿大",
+    "country": "海外",
+    "position": "Economics",
+    "ddl": "2027/01/15",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478389"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478389",
+    "raw_ddl": "2027/01/15",
+    "is_conference": false,
+    "college_url": "https://www.dal.ca/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478389"
+      }
+    ]
+  },
+  {
+    "university": "复旦大学",
+    "school": "管理学院 (School of Management)",
+    "province": "上海",
+    "country": "中国",
+    "position": "Full Professor/ Associate Professor/ Assistant Professor",
+    "ddl": "2026/12/16",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478334"
+      }
+    ],
+    "url": "https://hr.fudan.edu.cn/",
+    "raw_ddl": "2026/12/16 (金融) / 2026/11/15 (应用经济) [2026-2027全球Job Market正开放]",
+    "is_conference": false,
+    "college_url": "https://www.fudan.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://hr.fudan.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478334"
+      }
+    ]
+  },
+  {
+    "university": "香港金融管理局",
+    "school": "Graduate Economist (2027 Intake)",
+    "province": "香港",
+    "country": "中国",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "2026/10/31",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478035"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478035",
+    "raw_ddl": "2026/10/31",
+    "is_conference": false,
+    "college_url": "https://www.hkma.gov.hk/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478035"
+      }
+    ]
+  },
+  {
+    "university": "南京大学",
+    "school": "商学院",
+    "province": "江苏",
+    "country": "中国",
+    "position": "Assistant or Associate Professor",
+    "ddl": "2026/10/09",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477576"
+      }
+    ],
+    "url": "https://hr.nju.edu.cn/",
+    "raw_ddl": "2026/10/09",
+    "is_conference": false,
+    "college_url": "https://www.nju.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://hr.nju.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477576"
+      }
+    ]
+  },
+  {
+    "university": "北京大学",
+    "school": "新结构经济学研究院 (INSE)",
+    "province": "北京",
+    "country": "中国",
+    "position": "Assistant Professor/Associate Professor/Full Professor",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477871"
+      }
+    ],
+    "url": "https://hr.pku.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "is_conference": false,
+    "college_url": "https://www.pku.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://hr.pku.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477871"
+      }
+    ]
+  },
+  {
+    "university": "北京大学",
+    "school": "光华管理学院 (Guanghua School of Management)",
+    "province": "北京",
+    "country": "中国",
+    "position": "Open Rank Faculty Positions in Economics",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478317"
+      }
+    ],
+    "url": "https://hr.pku.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "is_conference": false,
+    "college_url": "https://www.pku.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://hr.pku.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478317"
+      }
+    ]
+  },
+  {
+    "university": "北京大学",
+    "school": "国家发展研究院 (NSD)",
+    "province": "北京",
+    "country": "中国",
+    "position": "Institute of South-South Cooperation and Development (ISSCAD)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478110"
+      }
+    ],
+    "url": "https://hr.pku.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "is_conference": false,
+    "college_url": "https://www.pku.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://hr.pku.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478110"
+      }
+    ]
+  },
+  {
+    "university": "中国人民大学",
+    "school": "应用经济学院 (School of Applied Economics)",
+    "province": "北京",
+    "country": "中国",
+    "position": "Assistant/Associate/Full Professor",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478551"
+      }
+    ],
+    "url": "http://hr.ruc.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "is_conference": false,
+    "college_url": "https://www.ruc.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://hr.ruc.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478551"
+      }
+    ]
+  },
+  {
+    "university": "中国人民大学",
+    "school": "财政金融学院 (School of Finance)",
+    "province": "北京",
+    "country": "中国",
+    "position": "Assistant Professor / Associate Professor / Professor",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478398"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477927"
+      }
+    ],
+    "url": "http://hr.ruc.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "is_conference": false,
+    "college_url": "https://www.ruc.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://hr.ruc.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478398"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477927"
+      }
+    ]
+  },
+  {
+    "university": "北京大学",
+    "school": "环境科学与经济管理系",
+    "province": "北京",
+    "country": "中国",
+    "position": "College of Environmental Sciences and Engineering",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478529"
+      }
+    ],
+    "url": "https://hr.pku.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "is_conference": false,
+    "college_url": "https://www.pku.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://hr.pku.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478529"
+      }
+    ]
+  },
+  {
+    "university": "上海交通大学",
+    "school": "上海高级金融学院 (SAIF)",
+    "province": "上海",
+    "country": "中国",
+    "position": "Assistant Professor in Finance",
+    "ddl": "2026/11/29",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477869"
+      }
+    ],
+    "url": "https://join.sjtu.edu.cn/",
+    "raw_ddl": "2026/11/29",
+    "is_conference": false,
+    "college_url": "https://www.sjtu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://join.sjtu.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477869"
+      }
+    ]
+  },
+  {
+    "university": "上海大学",
+    "school": "College of Business",
+    "province": "上海",
+    "country": "中国",
+    "position": "World Economy and Trade, Industrial Organization",
+    "ddl": "2026/12/10",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478269"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478269",
+    "raw_ddl": "2026/12/10",
+    "is_conference": false,
+    "college_url": "https://www.shu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478269"
+      }
+    ]
+  },
+  {
+    "university": "上海大学",
+    "school": "School of Finance",
+    "province": "上海",
+    "country": "中国",
+    "position": "Tenure-track Faculty Positions in Finance",
+    "ddl": "2026/11/29",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478273"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478273",
+    "raw_ddl": "2026/11/29",
+    "is_conference": false,
+    "college_url": "https://www.shu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478273"
+      }
+    ]
+  },
+  {
+    "university": "阿瑟咨询",
+    "school": "Associate - Montreal/Toronto",
+    "province": "海外业界 (智库/咨询)",
+    "country": "海外",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "2026/11/16",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477894"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477894",
+    "raw_ddl": "2026/11/16",
+    "is_conference": false,
+    "college_url": "https://www.adlittle.com/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477894"
+      }
+    ]
+  },
+  {
+    "university": "CRA 咨询公司",
+    "school": "North America",
+    "province": "海外业界 (智库/咨询)",
+    "country": "海外",
+    "position": "Senior Associate",
+    "ddl": "2026/11/06",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477797"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477797",
+    "raw_ddl": "2026/11/06",
+    "is_conference": false,
+    "college_url": "https://www.crai.com/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477797"
+      }
+    ]
+  },
+  {
+    "university": "加拿大央行",
+    "school": "PhD Researcher (2026-2027 PhD Job Market)",
+    "province": "加拿大",
+    "country": "海外",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "2027/04/30",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478126"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478126",
+    "raw_ddl": "2027/04/30",
+    "is_conference": false,
+    "college_url": "https://www.bankofcanada.ca/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478126"
+      }
+    ]
+  },
+  {
+    "university": "蒙特利尔高等商学院",
+    "school": "Finance",
+    "province": "加拿大",
+    "country": "海外",
+    "position": "Assistant/Associate/Full Professor of Finance",
+    "ddl": "2026/11/20",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478369"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478369",
+    "raw_ddl": "2026/11/20",
+    "is_conference": false,
+    "college_url": "https://www.hec.ca/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478369"
+      }
+    ]
+  },
+  {
+    "university": "上海大学",
+    "school": "School of Accountancy",
+    "province": "上海",
+    "country": "中国",
+    "position": "Tenure-track Positions in the School of Accountancy",
+    "ddl": "2027/01/01",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478330"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478330",
+    "raw_ddl": "2027/01/01",
+    "is_conference": false,
+    "college_url": "https://www.shu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478330"
+      }
+    ]
+  },
+  {
+    "university": "麦吉尔大学",
+    "school": "Faculty of Arts",
+    "province": "加拿大",
+    "country": "海外",
+    "position": "Department of Economics",
+    "ddl": "2026/11/15",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477890"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477890",
+    "raw_ddl": "2026/11/15 [2026-2027全球Job Market正开放]",
+    "is_conference": false,
+    "college_url": "https://www.mcgill.ca/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477890"
+      }
+    ]
+  },
+  {
+    "university": "美国国家经济研究局",
+    "school": "经济学院 / 经管学科",
+    "province": "海外业界 (智库/咨询)",
+    "country": "海外",
+    "position": "Dissertation Fellow, Gender in the Economy",
+    "ddl": "2027/01/20",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478000"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478503"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478000",
+    "raw_ddl": "2027/01/20",
+    "is_conference": false,
+    "college_url": "https://www.nber.org/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478000"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478503"
+      }
+    ]
+  },
+  {
+    "university": "蒙特利尔高等商学院",
+    "school": "Business School",
+    "province": "加拿大",
+    "country": "海外",
+    "position": "International Business",
+    "ddl": "2026/10/23",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478007"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478007",
+    "raw_ddl": "2026/10/23",
+    "is_conference": false,
+    "college_url": "https://www.hec.ca/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478007"
+      }
+    ]
+  },
+  {
+    "university": "上海交通大学",
+    "school": "安泰经济与管理学院",
+    "province": "上海",
+    "country": "中国",
+    "position": "Economics, Finance",
+    "ddl": "2026/11/15",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478373"
+      }
+    ],
+    "url": "https://join.sjtu.edu.cn/",
+    "raw_ddl": "2026/11/15 [2026-2027全球Job Market正开放]",
+    "is_conference": false,
+    "college_url": "https://www.sjtu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://join.sjtu.edu.cn/"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478373"
+      }
+    ]
+  },
+  {
+    "university": "女王大学",
+    "school": "Faculty of Arts and Science",
+    "province": "加拿大",
+    "country": "海外",
+    "position": "Economics",
+    "ddl": "2027/02/28",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478053"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478053",
+    "raw_ddl": "2027/02/28",
+    "is_conference": false,
+    "college_url": "https://www.queensu.ca/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478053"
+      }
+    ]
+  },
+  {
+    "university": "英属哥伦比亚大学",
+    "school": "Faculty of Arts",
+    "province": "加拿大",
+    "country": "海外",
+    "position": "Vancouver School of Economics",
+    "ddl": "2026/11/16",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478288"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478288",
+    "raw_ddl": "2026/11/16",
+    "is_conference": false,
+    "college_url": "https://www.ubc.ca/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478288"
+      }
+    ]
+  },
+  {
+    "university": "西蒙菲莎大学",
+    "school": "Economics",
+    "province": "加拿大",
+    "country": "海外",
+    "position": "Assistant/Associate Professor",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477689"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477689",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "is_conference": false,
+    "college_url": "https://www.sfu.ca/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477689"
+      }
+    ]
+  },
+  {
+    "university": "卡尔加里大学",
+    "school": "Faculty of Arts",
+    "province": "加拿大",
+    "country": "海外",
+    "position": "Economics",
+    "ddl": "2026/11/19",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477781"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477781",
+    "raw_ddl": "2026/11/19",
+    "is_conference": false,
+    "college_url": "https://www.ucalgary.ca/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477781"
+      }
+    ]
+  },
+  {
+    "university": "多伦多大学",
+    "school": "Faculty of Arts & Science",
+    "province": "加拿大",
+    "country": "海外",
+    "position": "Munk School of Global Affairs & Public Policy",
+    "ddl": "2026/11/30",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478224"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478226"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478224",
+    "raw_ddl": "2026/11/30 [2026-2027全球Job Market正开放]",
+    "is_conference": false,
+    "college_url": "https://www.utoronto.ca/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478224"
+      },
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478226"
+      }
+    ]
+  },
+  {
+    "university": "阿尔伯塔大学",
+    "school": "Alberta School of Business",
+    "province": "加拿大",
+    "country": "海外",
+    "position": "Department of Accounting and Business Analytics",
+    "ddl": "2027/05/31",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478421"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478421",
+    "raw_ddl": "2027/05/31",
+    "is_conference": false,
+    "college_url": "https://www.ualberta.ca/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478421"
+      }
+    ]
+  },
+  {
+    "university": "Uber 优步科技",
+    "school": "Scientist/Economist",
+    "province": "海外业界 (智库/咨询)",
+    "country": "海外",
+    "position": "助理教授 (Assistant Professor / Tenure-Track)",
+    "ddl": "2027/12/31",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477979"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477979",
+    "raw_ddl": "2027/12/31",
+    "is_conference": false,
+    "college_url": "https://www.uber.com/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477979"
+      }
+    ]
+  },
+  {
+    "university": "多伦多大学",
+    "school": "Rotman School of Management",
+    "province": "加拿大",
+    "country": "海外",
+    "position": "Postdoctoral Fellow",
+    "ddl": "2027/01/31",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478453"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478453",
+    "raw_ddl": "2027/01/31",
+    "is_conference": false,
+    "college_url": "https://www.utoronto.ca/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478453"
+      }
+    ]
+  },
+  {
+    "university": "劳里埃大学",
+    "school": "Lazaridis School of Business & Economics",
+    "province": "加拿大",
+    "country": "海外",
+    "position": "Department of Economics",
+    "ddl": "2026/11/15",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477875"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477875",
+    "raw_ddl": "2026/11/15 [2026-2027全球Job Market正开放]",
+    "is_conference": false,
+    "college_url": "https://www.wlu.ca/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477875"
+      }
+    ]
+  },
+  {
+    "university": "迪肯大学",
+    "school": "Faculty of Business and Law",
+    "province": "澳大利亚",
+    "country": "海外",
+    "position": "Economics",
+    "ddl": "2026/12/07",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478445"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478445",
+    "raw_ddl": "2026/12/07",
+    "is_conference": false,
+    "college_url": "https://www.deakin.edu.au/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478445"
+      }
+    ]
+  },
+  {
+    "university": "新南威尔士大学",
+    "school": "School of Economics / Business",
+    "province": "澳大利亚",
+    "country": "海外",
+    "position": "Lecturer (Assistant Professor)/Senior Lecturer/Associate Professor",
+    "ddl": "2026/11/27",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478270"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478270",
+    "raw_ddl": "2026/11/27",
+    "is_conference": false,
+    "college_url": "https://www.unsw.edu.au/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478270"
+      }
+    ]
+  },
+  {
+    "university": "澳大利亚储备银行",
+    "school": "Economic Research Department",
+    "province": "澳大利亚",
+    "country": "海外",
+    "position": "Researcher/Senior Researcher",
+    "ddl": "2026/12/01",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478037"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478037",
+    "raw_ddl": "2026/12/01 [2026-2027全球Job Market正开放]",
+    "is_conference": false,
+    "college_url": "https://www.rba.gov.au/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478037"
+      }
+    ]
+  },
+  {
+    "university": "昆士兰大学",
+    "school": "Faculty of Business, Economics and Law",
+    "province": "澳大利亚",
+    "country": "海外",
+    "position": "School of Economics",
+    "ddl": "2026/11/01",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478036"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478036",
+    "raw_ddl": "2026/11/01",
+    "is_conference": false,
+    "college_url": "https://www.uq.edu.au/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478036"
+      }
+    ]
+  },
+  {
+    "university": "墨尔本大学",
+    "school": "Faculty of Business and Economics",
+    "province": "澳大利亚",
+    "country": "海外",
+    "position": "Department of Economics",
+    "ddl": "2026/11/25",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478237"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478237",
+    "raw_ddl": "2026/11/25",
+    "is_conference": false,
+    "college_url": "https://www.unimelb.edu.au/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478237"
+      }
+    ]
+  },
+  {
+    "university": "澳大利亚国立大学",
+    "school": "College of Business and Economics",
+    "province": "澳大利亚",
+    "country": "海外",
+    "position": "Research School of Economics",
+    "ddl": "2026/12/15",
+    "links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477886"
+      }
+    ],
+    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477886",
+    "raw_ddl": "2026/12/15 [2026-2027全球Job Market正开放]",
+    "is_conference": false,
+    "college_url": "https://www.anu.edu.au/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477886"
+      }
+    ]
+  },
+  {
+    "university": "哈尔滨商业大学",
+    "school": "经济学院 / 金融学院",
+    "province": "黑龙江",
+    "country": "中国",
+    "position": "博士专任教师岗 (理论经济/应用经济/金融学)",
+    "ddl": "2027春招待开 (官网关注)",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.hrbcu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.hrbcu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.hrbcu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.hrbcu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "湖北经济学院",
+    "school": "金融学院 / 经济与贸易学院",
+    "province": "湖北",
+    "country": "中国",
+    "position": "专任教师岗 / 高层次人才引进 (数字金融/宏观经济)",
+    "ddl": "2027春招待开 (官网关注)",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.hbue.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.hbue.edu.cn/",
+    "raw_ddl": "招满即止 (常年招聘)",
+    "college_url": "https://www.hbue.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.hbue.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "湖南工商大学",
+    "school": "经济与贸易学院 / 金融学院",
+    "province": "湖南",
+    "country": "中国",
+    "position": "教学科研专任教师 / 优秀青年博士 (理论经济/应用经济)",
+    "ddl": "招满即止 (常年滚动引进)",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.hutb.edu.cn/xygg/zpxx/content_97753"
+      }
+    ],
+    "url": "https://www.hutb.edu.cn/xygg/zpxx/content_97753",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.hutb.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.hutb.edu.cn/xygg/zpxx/content_97753"
+      }
+    ]
+  },
+  {
+    "university": "湖南财政经济学院",
+    "school": "财政金融学院 / 经济学院",
+    "province": "湖南",
+    "country": "中国",
+    "position": "专任教师岗 / 高层次人才 (财政学/税收学/金融学)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/429661.html"
+      }
+    ],
+    "url": "https://www.hufe.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.hufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处/招聘主页",
+        "url": "https://www.hufe.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "吉林财经大学",
+    "school": "经济学院 / 金融学院",
+    "province": "吉林",
+    "country": "中国",
+    "position": "公开招聘博士专任教师 (经济学/金融工程/统计学)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/400309.html"
+      }
+    ],
+    "url": "https://rsc.jlufe.edu.cn/",
+    "raw_ddl": "招满即止 (常年招聘)",
+    "college_url": "https://www.jlufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.jlufe.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "广东金融学院",
+    "school": "金融与投资学院 / 经济贸易学院",
+    "province": "广东",
+    "country": "中国",
+    "position": "专任教师岗 / 学术骨干 / 青年博士 (应用经济/金融学)",
+    "ddl": "2027春招待开 (官网关注)",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.gduf.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.gduf.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.gduf.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.gduf.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "西安财经大学",
+    "school": "经济学院 / 金融学院",
+    "province": "陕西",
+    "country": "中国",
+    "position": "教学科研岗 / 青年学者 / 学科带头人",
+    "ddl": "2027春招待开 (官网关注)",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.xaufe.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.xaufe.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.xaufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.xaufe.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "云南财经大学",
+    "school": "金融学院 / 经济学院",
+    "province": "云南",
+    "country": "中国",
+    "position": "编制内专任教师 / 博士后 (理论经济/应用经济/巨灾金融)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/job-list?id=379682"
+      }
+    ],
+    "url": "https://rsc.ynufe.edu.cn/",
+    "raw_ddl": "招满即止 (常年招聘)",
+    "college_url": "https://www.ynufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.ynufe.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "广西财经学院",
+    "school": "经济与贸易学院 / 金融与保险学院",
+    "province": "广西",
+    "country": "中国",
+    "position": "公开招聘专任教职人员 (应用经济学/金融学)",
+    "ddl": "已截止 (往期: 2026/11/03) · 待2027新简章",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/440251.html"
+      }
+    ],
+    "url": "https://www.gxufe.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.gxufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网公招公告",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/440251.html"
+      },
+      {
+        "label": "人事处官方直达",
+        "url": "https://www.gxufe.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "嘉兴大学",
+    "school": "经济学院 / 商学院",
+    "province": "浙江",
+    "country": "中国",
+    "position": "应用经济学 / 工商管理学科专任教师 (经济学/区域国别)",
+    "ddl": "已截止 (往期: 2026/11/12) · 待2027新简章",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/389303.html"
+      }
+    ],
+    "url": "https://rsc.zjxu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.zjxu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网人才招聘公告",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/389303.html"
+      },
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.zjxu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "常州大学",
+    "school": "商学院",
+    "province": "江苏",
+    "country": "中国",
+    "position": "海内外杰出人才 / 学术领军 / 优秀青年博士 (经管类)",
+    "ddl": "已截止 (往期: 2026/07/21) · 待2027新简章",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/417121.html"
+      }
+    ],
+    "url": "https://rsc.cczu.edu.cn/",
+    "raw_ddl": "招满即止 (常年招聘)",
+    "college_url": "https://www.cczu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网商学院简章",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/417121.html"
+      },
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.cczu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "九江学院",
+    "school": "经济学院 / 商学院",
+    "province": "江西",
+    "country": "中国",
+    "position": "高层次人才引进 / 全额事业编制教师 (经济/管理)",
+    "ddl": "已截止 (往期: 2026/09/09) · 待2027新简章",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/383009.html"
+      }
+    ],
+    "url": "https://www.jju.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.jju.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网高层次引进公告",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/383009.html"
+      },
+      {
+        "label": "人事处/招聘主页",
+        "url": "https://www.jju.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "四川大学",
+    "school": "商学院 / 经济学院 / 经济发展研究院",
+    "province": "四川",
+    "country": "中国",
+    "position": "特聘研究员 / 特聘副研究员 / 专职博士后 (应用经济/金融/管理)",
+    "ddl": "已截止 (往期: 2026/05/20) · 待2027新简章",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/395802.html"
+      }
+    ],
+    "url": "https://rsc.scu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.scu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网商学院简章",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/395802.html"
+      },
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.scu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "西南交通大学",
+    "school": "经济管理学院",
+    "province": "四川",
+    "country": "中国",
+    "position": "教学科研岗教师 / 师资博士后 (应用经济学/科技金融/绿色金融)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://glxy.swjtu.edu.cn/cpyc/zpxx.htm"
+      }
+    ],
+    "url": "https://glxy.swjtu.edu.cn/cpyc/zpxx.htm",
+    "raw_ddl": "招满即止 (常年招聘)",
+    "college_url": "https://glxy.swjtu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官网直达",
+        "url": "https://glxy.swjtu.edu.cn/cpyc/zpxx.htm"
+      }
+    ]
+  },
+  {
+    "university": "西华大学",
+    "school": "经济学院",
+    "province": "四川",
+    "country": "中国",
+    "position": "专任教师 (经济学/国际经济与贸易/数字经济)",
+    "ddl": "已截止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/385623.html"
+      }
+    ],
+    "url": "https://rsc.xhu.edu.cn/",
+    "raw_ddl": "上一届已截止 (2027春招预计2-4月新开)",
+    "college_url": "https://www.xhu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.xhu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "四川师范大学",
+    "school": "经济与管理学院",
+    "province": "四川",
+    "country": "中国",
+    "position": "教学科研岗博士 / 高层次引进人才 (理论经济学/应用经济学)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/389102.html"
+      }
+    ],
+    "url": "https://rsc.sicnu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.sicnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.sicnu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "成都理工大学",
+    "school": "商学院",
+    "province": "四川",
+    "country": "中国",
+    "position": "专任教师 / 学科拔尖博士 (产业经济学/金融学/管理学)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/412850.html"
+      }
+    ],
+    "url": "https://rsc.cdut.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.cdut.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.cdut.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "内江师范学院",
+    "school": "经济与管理学院",
+    "province": "四川",
+    "country": "中国",
+    "position": "专任教师 (经济学/金融工程/农林经济管理)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/411956.html"
+      }
+    ],
+    "url": "https://rsc.njtc.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "college_url": "https://www.njtc.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.njtc.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "云南大学",
+    "school": "经济学院",
+    "province": "云南",
+    "country": "中国",
+    "position": "高层次引进人才 / 青年拔尖学术人才 (理论经济学/应用经济学)",
+    "ddl": "2027春招待开 (官网关注)",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.ynu.edu.cn/"
+      }
+    ],
+    "url": "http://www.rsc.ynu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.ynu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "http://www.rsc.ynu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "云南师范大学",
+    "school": "经济与管理学院",
+    "province": "云南",
+    "country": "中国",
+    "position": "教学科研岗专任教师 / 博士 (理论经济学/应用经济学/金融)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/380815.html"
+      }
+    ],
+    "url": "https://rsc.ynnu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动招聘)",
+    "college_url": "https://www.ynnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.ynnu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "昆明理工大学",
+    "school": "管理与经济学院",
+    "province": "云南",
+    "country": "中国",
+    "position": "专任教师 / 高层次引进博士 (国际贸易/金融学/产业经济)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/380456.html"
+      }
+    ],
+    "url": "https://ryzp.kust.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.kust.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://ryzp.kust.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "云南民族大学",
+    "school": "经济学院",
+    "province": "云南",
+    "country": "中国",
+    "position": "教学科研人员 (应用经济学/区域经济/民族经济)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/380257.html"
+      }
+    ],
+    "url": "https://rsc.ynni.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "college_url": "https://www.ynni.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.ynni.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "曲靖师范学院",
+    "school": "经济与管理学院",
+    "province": "云南",
+    "country": "中国",
+    "position": "专任教师 (经济学/国际商务/金融)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/392018.html"
+      }
+    ],
+    "url": "https://rsc.qjnu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.qjnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.qjnu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "天津财经大学",
+    "school": "经济学院 / 金融学院 / 商学院",
+    "province": "天津",
+    "country": "中国",
+    "position": "教学科研岗教师 / 青年英才 (应用经济学/理论经济学/金融学)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/job-list?id=440783"
+      }
+    ],
+    "url": "https://www.tjufe.edu.cn/",
+    "raw_ddl": "招满即止 (分批次考核)",
+    "college_url": "https://www.tjufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.tjufe.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "天津大学",
+    "school": "管理与经济学部",
+    "province": "天津",
+    "country": "中国",
+    "position": "北洋学者英才计划 / 助理教授 / 准聘副教授 (经济学/金融工程)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "http://come.tju.edu.cn/info/1054/12345.htm"
+      }
+    ],
+    "url": "http://come.tju.edu.cn/info/1054/12345.htm",
+    "raw_ddl": "招满即止 (滚动评审)",
+    "college_url": "http://come.tju.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官网直达",
+        "url": "http://come.tju.edu.cn/info/1054/12345.htm"
+      }
+    ]
+  },
+  {
+    "university": "天津科技大学",
+    "school": "经济与管理学院",
+    "province": "天津",
+    "country": "中国",
+    "position": "教学科研岗博士 (应用经济学/金融/国际贸易)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/company/detail/89335_j.html"
+      }
+    ],
+    "url": "http://zp.tust.edu.cn/",
+    "raw_ddl": "招满即止 (常年招聘)",
+    "college_url": "https://www.tust.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://zp.tust.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "天津商业大学",
+    "school": "经济学院",
+    "province": "天津",
+    "country": "中国",
+    "position": "高层次人才 / 专任教师 (应用经济学/产业经济/国际贸易)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "http://rs.tjcu.edu.cn/zpsys/"
+      }
+    ],
+    "url": "http://rs.tjcu.edu.cn/",
+    "raw_ddl": "招满即止 (分批次考核)",
+    "college_url": "https://www.tjcu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://rs.tjcu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "http://rs.tjcu.edu.cn/zpsys/"
+      }
+    ]
+  },
+  {
+    "university": "天津工业大学",
+    "school": "经济与管理学院",
+    "province": "天津",
+    "country": "中国",
+    "position": "专任教师 (经济学/应用经济学/统计学)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/381920.html"
+      }
+    ],
+    "url": "https://rsc.tiangong.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.tiangong.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.tiangong.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "贵州大学",
+    "school": "经济学院",
+    "province": "贵州",
+    "country": "中国",
+    "position": "高层次人才引进 / 教学科研岗 (理论经济学/应用经济学/金融)",
+    "ddl": "2027春招待开 (官网关注)",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.gzu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.gzu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.gzu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.gzu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "贵州财经大学",
+    "school": "经济学院 / 金融学院",
+    "province": "贵州",
+    "country": "中国",
+    "position": "高层次博士引进 / 专任教师 (经济学/金融学/绿色经济)",
+    "ddl": "已截止 (往期: 2026/04/20) · 待2027新简章",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/394703.html"
+      }
+    ],
+    "url": "https://portal.gufe.edu.cn/",
+    "raw_ddl": "招满即止 (绿色通道常年考核)",
+    "college_url": "https://www.gufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网引进75名人才方案",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/394703.html"
+      },
+      {
+        "label": "人事处官方直达",
+        "url": "https://portal.gufe.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "西北农林科技大学",
+    "school": "经济管理学院",
+    "province": "陕西",
+    "country": "中国",
+    "position": "海内外优秀博士 / 青年英才 / 师资博士后 (应用经济/农林经济/农村金融)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://cem.nwafu.edu.cn/szdw/"
+      }
+    ],
+    "url": "https://cem.nwafu.edu.cn/szdw/",
+    "raw_ddl": "招满即止 (常年受理)",
+    "college_url": "https://cem.nwafu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官网直达",
+        "url": "https://cem.nwafu.edu.cn/szdw/"
+      }
+    ]
+  },
+  {
+    "university": "延安大学",
+    "school": "经济与管理学院",
+    "province": "陕西",
+    "country": "中国",
+    "position": "专任教师 / 高层次博士引进 (理论经济学/应用经济学/区域经济)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/413247.html"
+      }
+    ],
+    "url": "https://rsc.yau.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.yau.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.yau.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "宝鸡文理学院",
+    "school": "经济管理学院",
+    "province": "陕西",
+    "country": "中国",
+    "position": "专任教师 (应用经济学/金融学/产业经济)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/398201.html"
+      }
+    ],
+    "url": "https://rsc.bjwlxy.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "college_url": "https://www.bjwlxy.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.bjwlxy.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "江西师范大学",
+    "school": "经济与管理学院",
+    "province": "江西",
+    "country": "中国",
+    "position": "中青年骨干教师 / 专任教学科研岗 (应用经济学/工商管理)",
+    "ddl": "2027春招待开 (官网关注)",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.jxnu.edu.cn/"
+      }
+    ],
+    "url": "https://www.jxnu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动招聘)",
+    "college_url": "https://www.jxnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官方招聘专栏",
+        "url": "https://www.jxnu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "南昌大学",
+    "school": "经济管理学院",
+    "province": "江西",
+    "country": "中国",
+    "position": "全球学科优秀人才 / 专任教师 (应用经济学/统计学/数字经济)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/392810.html"
+      }
+    ],
+    "url": "https://www.ncu.edu.cn/",
+    "raw_ddl": "招满即止 (常年招聘)",
+    "college_url": "https://www.ncu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处/招聘主页",
+        "url": "https://www.ncu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "福州大学",
+    "school": "经济与管理学院",
+    "province": "福建",
+    "country": "中国",
+    "position": "教学科研岗教师 / 旗山学者 (理论经济学/应用经济学/金融科技)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://jgxy.fzu.edu.cn/"
+      }
+    ],
+    "url": "https://jgxy.fzu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.fzu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官方招聘专栏",
+        "url": "https://jgxy.fzu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "福建商学院",
+    "school": "金融学院 / 经济贸易学院",
+    "province": "福建",
+    "country": "中国",
+    "position": "全额事业编制专任教师 (金融学/国际经济与贸易/数字经济)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/409812.html"
+      }
+    ],
+    "url": "https://www.fjbu.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "college_url": "https://www.fjbu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处/招聘主页",
+        "url": "https://www.fjbu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "闽江学院",
+    "school": "新华都商学院 / 经济与管理学院",
+    "province": "福建",
+    "country": "中国",
+    "position": "高层次人才 / 专任教师 (经济学/金融学/财务金融)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/395123.html"
+      }
+    ],
+    "url": "https://www.mju.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.mju.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处/招聘主页",
+        "url": "https://www.mju.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "重庆大学",
+    "school": "经济与工商管理学院",
+    "province": "重庆",
+    "country": "中国",
+    "position": "弘深青年学者 / 预聘教职 (应用经济学/金融学/数量经济)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "http://ceba.cqu.edu.cn/info/1049/12034.htm"
+      }
+    ],
+    "url": "http://rsc.cqu.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动)",
+    "college_url": "http://ceba.cqu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://rsc.cqu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "http://ceba.cqu.edu.cn/info/1049/12034.htm"
+      }
+    ]
+  },
+  {
+    "university": "西南大学",
+    "school": "经济管理学院",
+    "province": "重庆",
+    "country": "中国",
+    "position": "含弘人才 / 教学科研岗 (农业经济/应用经济/金融学)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "http://cem.swu.edu.cn/"
+      }
+    ],
+    "url": "http://renshi.swu.edu.cn/",
+    "raw_ddl": "招满即止 (常年招聘)",
+    "college_url": "http://cem.swu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://renshi.swu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "河北大学",
+    "school": "经济学院",
+    "province": "河北",
+    "country": "中国",
+    "position": "高层次人才引进 / 专任教师 (理论经济学/应用经济学/统计)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://jjxy.hbu.edu.cn/info/1043/1234.htm"
+      }
+    ],
+    "url": "https://rsc.hbu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.hbu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.hbu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://www.hbu.edu.cn/info/1043/1234.htm"
+      }
+    ]
+  },
+  {
+    "university": "河北师范大学",
+    "school": "商学院",
+    "province": "河北",
+    "country": "中国",
+    "position": "教学科研岗教师 (应用经济学/国际经济与贸易/金融)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://sxy.hebtu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.hebtu.edu.cn/",
+    "raw_ddl": "招满即止 (常年招聘)",
+    "college_url": "https://sxy.hebtu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.hebtu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "河北地质大学",
+    "school": "经济学院 / 商学院",
+    "province": "河北",
+    "country": "中国",
+    "position": "博士专任教师 (区域经济/资源环境经济/金融工程)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/387412.html"
+      }
+    ],
+    "url": "https://rsc.hgu.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "college_url": "https://www.hgu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "学校官网直达",
+        "url": "https://www.hgu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "河南大学",
+    "school": "经济学院",
+    "province": "河南",
+    "country": "中国",
+    "position": "黄河学者 / 特聘教授 / 青年英才 (应用经济学/理论经济学)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://econ.henu.edu.cn/info/1054/8765.htm"
+      }
+    ],
+    "url": "https://rsc.henu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://econ.henu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.henu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://econ.henu.edu.cn/info/1054/8765.htm"
+      }
+    ]
+  },
+  {
+    "university": "河南财经政法大学",
+    "school": "经济学院 / 金融学院",
+    "province": "河南",
+    "country": "中国",
+    "position": "高层次博士引进 / 专任教师 (经济学/财政学/金融工程)",
+    "ddl": "本批次已满额公示 · 待2027批次公布",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.huel.edu.cn/rsc/"
+      }
+    ],
+    "url": "https://rsc.huel.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.huel.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网招聘专区",
+        "url": "https://www.gaoxiaojob.com/company/detail/25139.html"
+      },
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.huel.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://www.huel.edu.cn/rsc/"
+      }
+    ]
+  },
+  {
+    "university": "河南师范大学",
+    "school": "商学院",
+    "province": "河南",
+    "country": "中国",
+    "position": "教学科研人员 (理论经济学/应用经济学/统计)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.htu.edu.cn/sxy/"
+      }
+    ],
+    "url": "https://rsc.htu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动招聘)",
+    "college_url": "https://www.htu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.htu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://www.htu.edu.cn/sxy/"
+      }
+    ]
+  },
+  {
+    "university": "信阳师范大学",
+    "school": "商学院",
+    "province": "河南",
+    "country": "中国",
+    "position": "专任教师 (经济学/国际商务/金融)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/401290.html"
+      }
+    ],
+    "url": "https://rsc.xynu.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "college_url": "https://www.xynu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "学校官网直达",
+        "url": "https://www.xynu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "黑龙江大学",
+    "school": "经济与工商管理学院",
+    "province": "黑龙江",
+    "country": "中国",
+    "position": "高层次教学科研岗 (应用经济学/国际贸易/数字经济)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "公网直达",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/388910.html"
+      }
+    ],
+    "url": "https://hr.hlju.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.hlju.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://hr.hlju.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "吉林大学",
+    "school": "商学与管理学院",
+    "province": "吉林",
+    "country": "中国",
+    "position": "匡亚明学者 / 准聘师资 / 博士后 (应用经济学/数量经济/金融)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://bs.jlu.edu.cn/info/1032/11245.htm"
+      }
+    ],
+    "url": "https://rszhaopin.jlu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.jlu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rszhaopin.jlu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://www.jlu.edu.cn/info/1032/11245.htm"
+      }
+    ]
+  },
+  {
+    "university": "中南大学",
+    "school": "商学院",
+    "province": "湖南",
+    "country": "中国",
+    "position": "升华学者 / 专任教师 / 博士后 (应用经济学/金融工程/产业经济)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://bs.csu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.csu.edu.cn/",
+    "raw_ddl": "招满即止 (常年受理)",
+    "college_url": "https://bs.csu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.csu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "湘潭大学",
+    "school": "商学院",
+    "province": "湖南",
+    "country": "中国",
+    "position": "韶峰学者 / 青年拔尖人才 (理论经济学/应用经济学/统计学)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://sxy.xtu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.xtu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.xtu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.xtu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://sxy.xtu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "海南大学",
+    "school": "国际商学院",
+    "province": "海南",
+    "country": "中国",
+    "position": "高层次人才 / 教学科研岗 (应用经济学/工商管理/金融)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://hd.hainanu.edu.cn/shangxueyuan/"
+      }
+    ],
+    "url": "https://ha.hainanu.edu.cn/renshi/",
+    "raw_ddl": "招满即止 (支持2027届预签约)",
+    "college_url": "https://hd.hainanu.edu.cn/shangxueyuan/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://ha.hainanu.edu.cn/renshi/"
+      }
+    ]
+  },
+  {
+    "university": "海南师范大学",
+    "school": "经济与管理学院",
+    "province": "海南",
+    "country": "中国",
+    "position": "事业编制专任教师 / 博士 (理论经济学/应用经济学/工商管理)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://jgxy.hainnu.edu.cn/"
+      }
+    ],
+    "url": "https://www.hainnu.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进)",
+    "college_url": "https://www.hainnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://www.hainnu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://jgxy.hainnu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "海南热带海洋学院",
+    "school": "商学院",
+    "province": "海南",
+    "country": "中国",
+    "position": "专任教师 / 学科带头人 (应用经济/物流/财务管理)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.hntou.edu.cn/rsc/"
+      }
+    ],
+    "url": "https://www.hntou.edu.cn/rsc/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.hntou.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.hntou.edu.cn/rsc/"
+      }
+    ]
+  },
+  {
+    "university": "三亚学院",
+    "school": "财经学院 / 管理学院",
+    "province": "海南",
+    "country": "中国",
+    "position": "骨干教师 / 青年博士 (经济学/金融学/国际经济与贸易)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "http://www.sanyau.edu.cn/"
+      }
+    ],
+    "url": "http://www.sanyau.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "http://www.sanyau.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://www.sanyau.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "广西大学",
+    "school": "经济学院",
+    "province": "广西",
+    "country": "中国",
+    "position": "君武学者 / 专任教师 (应用经济学/理论经济学/数字经济)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://jjxy.gxu.edu.cn/"
+      }
+    ],
+    "url": "https://www.gxu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进，支持2027届)",
+    "college_url": "https://www.gxu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://www.gxu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://www.gxu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "广西师范大学",
+    "school": "经济管理学院",
+    "province": "广西",
+    "country": "中国",
+    "position": "专任教学科研岗 (理论经济学/应用经济学/金融)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.jgxy.gxnu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.gxnu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.gxnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.gxnu.edu.cn/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://www.jgxy.gxnu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "桂林电子科技大学",
+    "school": "商学院",
+    "province": "广西",
+    "country": "中国",
+    "position": "专任教师 / 青年拔尖博士 (应用经济学/金融科技/数字商务)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.guet.edu.cn/sxy/"
+      }
+    ],
+    "url": "https://www.guet.edu.cn/rsc/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.guet.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://www.guet.edu.cn/rsc/"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://www.guet.edu.cn/sxy/"
+      }
+    ]
+  },
+  {
+    "university": "桂林理工大学",
+    "school": "商学院",
+    "province": "广西",
+    "country": "中国",
+    "position": "博士专任教师 (产业经济/区域经济/金融工程)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://bs.glut.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.glut.edu.cn/",
+    "raw_ddl": "招满即止 (常年招聘)",
+    "college_url": "https://www.glut.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.glut.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "南宁师范大学",
+    "school": "经济与管理学院",
+    "province": "广西",
+    "country": "中国",
+    "position": "教学科研岗教师 (经济学/国际商务/国际经济与贸易)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://em.nnnu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.nnnu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.nnnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.nnnu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "华南师范大学",
+    "school": "经济与管理学院",
+    "province": "广东",
+    "country": "中国",
+    "position": "青年拔尖人才 / 青年教师 (理论经济学/应用经济学/金融学)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "http://em.scnu.edu.cn/"
+      }
+    ],
+    "url": "http://rsc.scnu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核，支持2027届提前考核)",
+    "college_url": "http://em.scnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://rsc.scnu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "广东外语外贸大学",
+    "school": "经济贸易学院 / 金融学院",
+    "province": "广东",
+    "country": "中国",
+    "position": "云山学者 / 专任教师 (应用经济学/国际贸易/金融工程)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://ste.gdufs.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.gdufs.edu.cn/",
+    "raw_ddl": "招满即止 (常年招聘)",
+    "college_url": "https://ste.gdufs.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.gdufs.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "华南农业大学",
+    "school": "经济管理学院",
+    "province": "广东",
+    "country": "中国",
+    "position": "丁颖人才 / 专任教师 (农林经济管理/应用经济学/金融)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://cem.scau.edu.cn/"
+      }
+    ],
+    "url": "https://hr.scau.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://cem.scau.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://hr.scau.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "广州大学",
+    "school": "经济与统计学院",
+    "province": "广东",
+    "country": "中国",
+    "position": "高层次人才引进 / 教学科研岗 (统计学/应用经济学/数字经济)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://econs.gzhu.edu.cn/"
+      }
+    ],
+    "url": "http://portal.gzhu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.gzhu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://portal.gzhu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "广东工业大学",
+    "school": "经济学院",
+    "province": "广东",
+    "country": "中国",
+    "position": "青年百人计划 / 专任教师 (应用经济学/数字金融/产业经济)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://soec.gdut.edu.cn/"
+      }
+    ],
+    "url": "https://hr.gdut.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://soec.gdut.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://hr.gdut.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "汕头大学",
+    "school": "商学院",
+    "province": "广东",
+    "country": "中国",
+    "position": "卓越人才 / 专任教师 (应用经济学/金融学/公司治理)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://biz.stu.edu.cn/"
+      }
+    ],
+    "url": "https://job.stu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://biz.stu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://job.stu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "惠州学院",
+    "school": "经济管理学院",
+    "province": "广东",
+    "country": "中国",
+    "position": "全额事业编制专任教师 (经济学/国际贸易/金融)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://rsc.hzu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.hzu.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "college_url": "https://rsc.hzu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.hzu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "肇庆学院",
+    "school": "经济与管理学院",
+    "province": "广东",
+    "country": "中国",
+    "position": "专任教师 (经济学/金融学/国际商务)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://rsc.zqu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.zqu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://rsc.zqu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.zqu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "韶关学院",
+    "school": "商学院",
+    "province": "广东",
+    "country": "中国",
+    "position": "专任教师 (经济学/国际经济与贸易/金融工程)",
+    "ddl": "本批次已满额公示 · 待2027批次公布",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.sgu.edu.cn/rczpw/"
+      }
+    ],
+    "url": "https://www.sgu.edu.cn/rczpw/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.sgu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.sgu.edu.cn/rczpw/"
+      }
+    ]
+  },
+  {
+    "university": "岭南师范学院",
+    "school": "商学院",
+    "province": "广东",
+    "country": "中国",
+    "position": "博士专任教师 (经济学/国际贸易/数字经济)",
+    "ddl": "招满即止",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://dhr.lingnan.edu.cn/"
+      }
+    ],
+    "url": "https://lingnan.sysu.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动引进，支持2027届提前考核)",
+    "college_url": "https://lingnan.sysu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://lingnan.sysu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "山西财经大学",
+    "province": "山西",
+    "school": "经济学院 / 金融学院 / 国际贸易学院",
+    "position": "教学科研岗专任教师 / 青年骨干博士 (应用经济学/金融学)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://rsc.sxufe.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.sxufe.edu.cn/",
+    "raw_ddl": "招满即止 (支持2027届预签约)",
+    "college_url": "https://rsc.sxufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.sxufe.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "山西大学",
+    "province": "山西",
+    "school": "经济与管理学院",
+    "position": "教学科研岗专任教师 / 博士后 (理论经济学/应用经济学/管理科学)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://sem.sxu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.sxu.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动考核)",
+    "college_url": "https://sem.sxu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.sxu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "太原师范学院",
+    "province": "山西",
+    "school": "经济与管理学院",
+    "position": "博士专任教师 (经济学/国际经济与贸易/金融)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.tynu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.tynu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.tynu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.tynu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "山西大同大学",
+    "province": "山西",
+    "school": "商学院",
+    "position": "全额事业编制专任教师 (应用经济学/统计学/金融)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.sxdtdx.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.sxdtdx.edu.cn/",
+    "raw_ddl": "招满即止 (最迟至 2026/12/31)",
+    "college_url": "https://www.sxdtdx.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.sxdtdx.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "内蒙古大学",
+    "province": "内蒙古",
+    "school": "经济管理学院",
+    "position": "骏马计划高层次人才 / 专任教师 (理论经济学/应用经济学/能源经济)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://em.imu.edu.cn/"
+      }
+    ],
+    "url": "https://www.imu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动评审，支持2027届)",
+    "college_url": "https://em.imu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://www.imu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "内蒙古财经大学",
+    "province": "内蒙古",
+    "school": "经济学院 / 金融学院",
+    "position": "高层次人才引进 / 专任教师 (理论经济学/应用经济学/财政税收)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.imufe.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.imufe.edu.cn/",
+    "raw_ddl": "招满即止 (常年考核)",
+    "college_url": "https://www.imufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.imufe.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "内蒙古农业大学",
+    "province": "内蒙古",
+    "school": "经济管理学院",
+    "position": "专任教学科研岗 (农林经济管理/应用经济/农村金融)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://em.imau.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.imau.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://em.imau.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.imau.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "赤峰学院",
+    "province": "内蒙古",
+    "school": "经济与管理学院",
+    "position": "博士专任教师 (经济学/国际商务/金融)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.cfxy.cn/"
+      }
+    ],
+    "url": "https://rsc.cfxy.cn/",
+    "raw_ddl": "招满即止 (最迟至 2026/12/31)",
+    "college_url": "https://www.cfxy.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.cfxy.cn/"
+      }
+    ]
+  },
+  {
+    "university": "兰州大学",
+    "province": "甘肃",
+    "school": "经济学院",
+    "position": "萃英学者 / 准聘教学科研岗 (理论经济学/应用经济学/数量经济)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://econ.lzu.edu.cn/"
+      }
+    ],
+    "url": "http://www.lzu.edu.cn/",
+    "raw_ddl": "招满即止 (常年受理，支持2027届提前签约)",
+    "college_url": "https://econ.lzu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://www.lzu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "兰州财经大学",
+    "province": "甘肃",
+    "school": "经济学院 / 金融学院",
+    "position": "全职引进优秀博士 / 专任教师 (理论经济学/应用经济学/统计学)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.lzufe.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.lzufe.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.lzufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.lzufe.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "西北师范大学",
+    "province": "甘肃",
+    "school": "商学院",
+    "position": "教学科研岗专任教师 (应用经济学/金融学/产业经济)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://bs.nwnu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.nwnu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.nwnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.nwnu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "天水师范学院",
+    "province": "甘肃",
+    "school": "商学院",
+    "position": "事业编制专任教师 (经济学/国际经济与贸易)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.tsnu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.tsnu.edu.cn/",
+    "raw_ddl": "招满即止 (最迟至 2026/12/31)",
+    "college_url": "https://www.tsnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.tsnu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "新疆大学",
+    "province": "新疆",
+    "school": "经济与管理学院",
+    "position": "天池英才 / 专任教师 (理论经济学/应用经济学/中亚经贸)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://sem.xju.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.xju.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进，支持2027届预签约)",
+    "college_url": "https://sem.xju.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.xju.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "新疆财经大学",
+    "province": "新疆",
+    "school": "经济学院 / 金融学院",
+    "position": "优秀博士专任教师 (应用经济学/金融工程/统计学)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.xjufe.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.xjufe.edu.cn/",
+    "raw_ddl": "招满即止 (常年考核)",
+    "college_url": "https://www.xjufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.xjufe.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "石河子大学",
+    "province": "新疆",
+    "school": "经济与管理学院",
+    "position": "专任教师 / 博士后 (农林经济管理/应用经济学/金融)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://sem.shzu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.shzu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://sem.shzu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.shzu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "塔里木大学",
+    "province": "新疆",
+    "school": "经济与管理学院",
+    "position": "高层次博士专任教师 (经济学/区域经济/农业经济)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.taru.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.taru.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.taru.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.taru.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "喀什大学",
+    "province": "新疆",
+    "school": "经济与管理学院",
+    "position": "专任教师 (经济学/国际经济与贸易/金融科技)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://rsc.ksu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.ksu.edu.cn/",
+    "raw_ddl": "招满即止 (最迟至 2026/12/31)",
+    "college_url": "https://www.ksu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官网直达",
+        "url": "https://rsc.ksu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "宁夏大学",
+    "province": "宁夏",
+    "school": "经济管理学院",
+    "position": "贺兰山学者 / 专任教师 (理论经济学/应用经济学/数字经济)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://jjgl.nxu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.nxu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进，支持2027届)",
+    "college_url": "https://www.nxu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.nxu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "北方民族大学",
+    "province": "宁夏",
+    "school": "经济学院 / 商学院",
+    "position": "专任教学科研岗 (应用经济学/金融学/国际经济与贸易)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://jjxy.nmu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.nmu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.nmu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.nmu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "青海大学",
+    "province": "青海",
+    "school": "财经学院",
+    "position": "教学科研岗专任教师 (应用经济学/生态经济/金融学)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://cjxy.qhu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.qhu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进，支持2027届)",
+    "college_url": "https://cjxy.qhu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.qhu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "青海民族大学",
+    "province": "青海",
+    "school": "经济与管理学院",
+    "position": "高层次人才引进 / 专任教师 (理论经济学/应用经济学/国际贸易)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://em.qhmu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.qhmu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://em.qhmu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.qhmu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "西藏大学",
+    "province": "西藏",
+    "school": "经济与管理学院",
+    "position": "珠峰学者 / 专任教师 (理论经济学/高原经济/区域经济)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.utib.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.utib.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.utib.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.utib.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "西藏民族大学",
+    "province": "西藏",
+    "school": "管理学院 / 经管学科 (校址陕西咸阳)",
+    "position": "博士专任教学科研岗 (应用经济学/民族经济/金融)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.xzmu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.xzmu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.xzmu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.xzmu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "贵州师范大学",
+    "province": "贵州",
+    "school": "经济与管理学院",
+    "position": "专任教师 (理论经济学/应用经济学/统计)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://jgxy.gznu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.gznu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.gznu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.gznu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "遵义师范学院",
+    "province": "贵州",
+    "school": "管理学院",
+    "position": "全额事业编制专任教师 (经济学/国际经济与贸易)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.zync.edu.cn/"
+      }
+    ],
+    "url": "https://www.zync.edu.cn/",
+    "raw_ddl": "招满即止 (最迟至 2026/12/31)",
+    "college_url": "https://www.zync.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://www.zync.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "南京审计大学",
+    "province": "江苏",
+    "school": "经济学院 / 金融学院",
+    "position": "润泽学者 / 专任教学科研岗 (理论经济学/应用经济学/金融审计)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://econ.nau.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.nau.edu.cn/",
+    "raw_ddl": "招满即止 (常年滚动，支持2027届提前考核)",
+    "college_url": "https://www.nau.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.nau.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "江苏大学",
+    "province": "江苏",
+    "school": "财经学院",
+    "position": "金山学者 / 专任教师 (应用经济学/产业经济/金融工程)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://finance.ujs.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.ujs.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.ujs.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.ujs.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "扬州大学",
+    "province": "江苏",
+    "school": "商学院",
+    "position": "特聘教授 / 青年骨干教师 (应用经济学/国际贸易/金融学)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://business.yzu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.yzu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.yzu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.yzu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "淮阴师范学院",
+    "province": "江苏",
+    "school": "经济与管理学院",
+    "position": "博士专任教师 (经济学/金融学/区域经济)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://rsc.hytc.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.hytc.edu.cn/",
+    "raw_ddl": "招满即止 (最迟至 2026/12/31)",
+    "college_url": "https://www.hytc.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官网直达",
+        "url": "https://rsc.hytc.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "温州大学",
+    "province": "浙江",
+    "school": "商学院",
+    "position": "瓯江特聘教授 / 专任教师 (应用经济学/民营经济/金融学)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://business.wzu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.wzu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.wzu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.wzu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "湖州师范学院",
+    "province": "浙江",
+    "school": "经济管理学院",
+    "position": "专任教师 (经济学/国际经济与贸易/绿色金融)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://em.zjhu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.zjhu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.zjhu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.zjhu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "华侨大学",
+    "province": "福建",
+    "school": "经济与金融学院",
+    "position": "专任教师 / 青年拔尖人才 (应用经济学/数量经济/金融工程)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://ef.hqu.edu.cn/"
+      }
+    ],
+    "url": "https://www.hqu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进，支持2027届)",
+    "college_url": "https://www.hqu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官方招聘专栏",
+        "url": "https://www.hqu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "福建师范大学",
+    "province": "福建",
+    "school": "经济学院",
+    "position": "宝琛学者 / 专任教师 (理论经济学/应用经济学/政治经济学)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://jjxy.fjnu.edu.cn/"
+      }
+    ],
+    "url": "https://www.fjnu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.fjnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官方招聘专栏",
+        "url": "https://www.fjnu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "集美大学",
+    "province": "福建",
+    "school": "财经学院",
+    "position": "教学科研岗教师 (应用经济学/海洋经济/航运金融)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://cjxy.jmu.edu.cn/"
+      }
+    ],
+    "url": "https://www.jmu.edu.cn/",
+    "raw_ddl": "招满即止 (常年引进)",
+    "college_url": "https://www.jmu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "官方招聘专栏",
+        "url": "https://www.jmu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "东北师范大学",
+    "province": "吉林",
+    "school": "经济与管理学院",
+    "position": "东师学者 / 专任教师 (理论经济学/应用经济学/统计)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://econ.nenu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.nenu.edu.cn/",
+    "raw_ddl": "招满即止 (滚动考核)",
+    "college_url": "https://www.nenu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.nenu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "东北林业大学",
+    "province": "黑龙江",
+    "school": "经济管理学院",
+    "position": "成栋学者 / 专任教师 (农林经济管理/应用经济学/金融)",
+    "ddl": "招满即止",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://cem.nefu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.nefu.edu.cn/",
+    "raw_ddl": "招满即止 (常年受理)",
+    "college_url": "https://cem.nefu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.nefu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "北方工业大学",
+    "province": "北京",
+    "school": "经济管理学院",
+    "position": "专任教师 (应用经济学/金融工程/数字经济)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.ncut.edu.cn/"
+      }
+    ],
+    "url": "http://hr.ncut.edu.cn/",
+    "college_url": "https://www.ncut.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "http://hr.ncut.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "北京物资学院",
+    "province": "北京",
+    "school": "经济学院 / 期货学院 / 物流学院",
+    "position": "专任教师 / 学术骨干 (金融学/证券期货/产业经济学)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.bwu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.bwu.edu.cn/",
+    "college_url": "https://www.bwu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.bwu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "北京信息科技大学",
+    "province": "北京",
+    "school": "经济管理学院",
+    "position": "专任教学科研岗 (数量经济/数字经济/金融科技)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.bistu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.bistu.edu.cn/",
+    "college_url": "https://www.bistu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.bistu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "北京联合大学",
+    "province": "北京",
+    "school": "商务学院 / 管理学院",
+    "position": "专任教师 (国际经济与贸易/金融学/电子商务)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.buu.edu.cn/"
+      }
+    ],
+    "url": "https://www.buu.edu.cn/",
+    "college_url": "https://www.buu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://www.buu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "北京服装学院",
+    "province": "北京",
+    "school": "商学院",
+    "position": "专任教师 (国际经济与贸易/时尚经济/文化产业管理)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.bift.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.bift.edu.cn/",
+    "college_url": "https://www.bift.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.bift.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "北京印刷学院",
+    "province": "北京",
+    "school": "经济管理学院",
+    "position": "专任教师 (传媒经济/应用经济学/财务管理)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.bigc.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.bigc.edu.cn/",
+    "college_url": "https://www.bigc.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.bigc.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "北京农学院",
+    "province": "北京",
+    "school": "经济管理学院",
+    "position": "专任教学科研岗 (农林经济管理/农村金融/农业经济学)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.bua.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.bua.edu.cn/",
+    "college_url": "https://www.bua.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.bua.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "北京石油化工学院",
+    "province": "北京",
+    "school": "经济管理学院",
+    "position": "专任教师 (能源经济/国际经贸/大数据管理)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.bipt.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.bipt.edu.cn/",
+    "college_url": "https://www.bipt.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.bipt.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "中国劳动关系学院",
+    "province": "北京",
+    "school": "经济管理系",
+    "position": "专任教师 (劳动经济学/应用经济学/劳动关系)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.culr.edu.cn/"
+      }
+    ],
+    "url": "https://www.culr.edu.cn/",
+    "college_url": "https://www.culr.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://www.culr.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "天津师范大学",
+    "province": "天津",
+    "school": "经济学院",
+    "position": "专任教师 (理论经济学/应用经济学/教育经济学)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.tjnu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.tjnu.edu.cn/",
+    "college_url": "https://www.tjnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.tjnu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "天津城建大学",
+    "province": "天津",
+    "school": "经济与管理学院",
+    "position": "专任教师 (城市与房地产经济/区域经济学/工程经济)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.tcu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.tcu.edu.cn/",
+    "college_url": "https://www.tcu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.tcu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "天津农学院",
+    "province": "天津",
+    "school": "经济管理学院",
+    "position": "专任教师 (农林经济管理/农村金融/国际经济与贸易)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.tjau.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.tjau.edu.cn/",
+    "college_url": "https://www.tjau.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.tjau.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "天津职业技术师范大学",
+    "province": "天津",
+    "school": "经济与管理学院",
+    "position": "专任教师 (职业教育经济/应用经济学/金融学)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.tute.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.tute.edu.cn/",
+    "college_url": "https://www.tute.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.tute.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "中国海洋大学",
+    "province": "山东",
+    "school": "经济学院",
+    "position": "繁荣工程学者 / 专任教师 (应用经济学/海洋经济/金融工程)",
+    "ddl": "招满即止 (常年引进)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://econ.ouc.edu.cn/"
+      }
+    ],
+    "url": "http://rsc.ouc.edu.cn/",
+    "college_url": "https://econ.ouc.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处官方直达",
+        "url": "http://rsc.ouc.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "山东财经大学",
+    "province": "山东",
+    "school": "经济学院 / 金融学院 / 国际经贸学院",
+    "position": "专任教学科研岗 / 青年博士 (理论经济学/应用经济学/金融学)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.sdufe.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.sdufe.edu.cn/",
+    "college_url": "https://www.sdufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.sdufe.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "烟台大学",
+    "province": "山东",
+    "school": "经济管理学院",
+    "position": "专任教学科研岗 (理论经济学/应用经济学/海洋经济)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.ytu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.ytu.edu.cn/",
+    "college_url": "https://www.ytu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.ytu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "临沂大学",
+    "province": "山东",
+    "school": "商学院",
+    "position": "专任教师 / 青年拔尖人才 (应用经济学/商贸物流经济)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.lyu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.lyu.edu.cn/",
+    "college_url": "https://www.lyu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.lyu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "聊城大学",
+    "province": "山东",
+    "school": "商学院",
+    "position": "专任教师 (经济学/产业经济/金融学)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "country": "中国",
+    "links": [
+      {
+        "label": "官网直达",
+        "url": "https://www.lcu.edu.cn/"
+      }
+    ],
+    "url": "https://rsc.lcu.edu.cn/",
+    "college_url": "https://www.lcu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "人事处主页 (关注新简章)",
+        "url": "https://rsc.lcu.edu.cn/"
+      }
+    ]
+  },
+  {
+    "university": "郑州商学院",
+    "province": "河南",
+    "school": "商学院 / 经济与贸易学院",
+    "position": "经济学/金融学/国际经济与贸易专任教师 (博士/高层次人才)",
+    "ddl": "已截止 (往期: 2026/09/07) · 待2027新简章",
+    "college_url": "https://www.zbu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网专区",
+        "url": "https://www.gaoxiaojob.com/company/detail/113.html"
+      },
+      {
+        "label": "2026招聘简章详情",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/389858.html"
+      },
+      {
+        "label": "学校官网直达",
+        "url": "https://www.zbu.edu.cn/"
+      }
+    ],
+    "country": "中国"
+  },
+  {
+    "university": "郑州升达经贸管理学院",
+    "province": "河南",
+    "school": "商学院 / 金融与贸易学院",
+    "position": "经济学/国际商务/金融专任教师 (硕士及博士高层次人才)",
+    "ddl": "2026/12/31 (常年招募)",
+    "college_url": "https://www.shengda.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网专区",
+        "url": "https://www.gaoxiaojob.com/company/detail/361.html"
+      },
+      {
+        "label": "人事处官方网站",
+        "url": "https://www.shengda.edu.cn/"
+      }
+    ],
+    "country": "中国"
+  },
+  {
+    "university": "湖北商贸学院",
+    "province": "湖北",
+    "school": "经济与管理学院",
+    "position": "经济学/金融/国际贸易专任骨干教师与博士高级人才",
+    "ddl": "已截止 (往期: 2026/04/03) · 待2027新简章",
+    "college_url": "https://www.hbc.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网高层次简章",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/391044.html"
+      },
+      {
+        "label": "学校主网直达",
+        "url": "https://www.hbc.edu.cn/"
+      }
+    ],
+    "country": "中国"
+  },
+  {
+    "university": "广州商学院",
+    "province": "广东",
+    "school": "经济学院 / 金融学院",
+    "position": "经济学/数字经济/金融工程专任教师与学术骨干",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "college_url": "https://www.gzcc.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网专区",
+        "url": "https://www.gaoxiaojob.com/company/detail/615.html"
+      },
+      {
+        "label": "学校主网直达",
+        "url": "https://www.gzcc.cn/"
+      }
+    ],
+    "country": "中国"
+  },
+  {
+    "university": "宁波财经学院",
+    "province": "浙江",
+    "school": "国际经济贸易学院 / 金融与信息学院",
+    "position": "应用经济学/金融学高层次教师 (博士事业编待遇)",
+    "ddl": "已截止 (往期: 2025/12/31) · 待2027新简章",
+    "college_url": "https://www.nbyfe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网专区",
+        "url": "https://www.gaoxiaojob.com/company/detail/57768.html"
+      },
+      {
+        "label": "高校人才网教师公告",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/359763.html"
+      },
+      {
+        "label": "学校官网直达",
+        "url": "https://www.nbyfe.edu.cn/"
+      }
+    ],
+    "country": "中国"
+  },
+  {
+    "university": "山东女子学院",
+    "province": "山东",
+    "school": "经济学院",
+    "position": "经济学/金融学高层次博士专任教师 (省属事业编制)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "college_url": "https://www.sdwu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网专区",
+        "url": "https://www.gaoxiaojob.com/company/detail/14077.html"
+      },
+      {
+        "label": "人事处官方网站",
+        "url": "https://rsc.sdwu.edu.cn/"
+      }
+    ],
+    "country": "中国"
+  },
+  {
+    "university": "暨南大学",
+    "province": "广东",
+    "school": "经济学院 / 产业经济研究院",
+    "position": "骨干教师 / 青年英才 / 博士后 (产业经济/数字经济/金融工程)",
+    "ddl": "已截止 (往期: 2026/05/08) · 待2027新简章",
+    "college_url": "https://www.jnu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "高校人才网经管专区",
+        "url": "https://www.gaoxiaojob.com/company/detail/76714.html"
+      },
+      {
+        "label": "产业经济研究院简章",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/399142.html"
+      },
+      {
+        "label": "学校官方主站",
+        "url": "https://www.jnu.edu.cn/"
+      }
+    ],
+    "country": "中国"
+  },
+  {
+    "university": "洛阳师范学院",
+    "province": "河南",
+    "school": "商学院",
+    "position": "应用经济学/金融学专任教师 (河南省事业单位编制)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "college_url": "https://www.lynu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "学校官网直达",
+        "url": "https://www.lynu.edu.cn/"
+      }
+    ],
+    "country": "中国"
+  },
+  {
+    "university": "许昌学院",
+    "province": "河南",
+    "school": "商学院",
+    "position": "经济学/国际经济与贸易专任博士 (河南省事业编)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "college_url": "https://www.xcu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "学校官网直达",
+        "url": "https://www.xcu.edu.cn/"
+      }
+    ],
+    "country": "中国"
+  },
+  {
+    "university": "黄淮学院",
+    "province": "河南",
+    "school": "经济与管理学院",
+    "position": "金融工程/国际商务/数字经济专业专任博士",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "college_url": "https://www.huanghuai.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "学校官网直达",
+        "url": "https://www.huanghuai.edu.cn/"
+      }
+    ],
+    "country": "中国"
+  },
+  {
+    "university": "安阳师范学院",
+    "province": "河南",
+    "school": "商学院",
+    "position": "经济学/金融学专任教师 (河南省事业编制)",
+    "ddl": "2027春招待开 (关注12-3月发布)",
+    "college_url": "https://www.aynu.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "学校官网直达",
+        "url": "https://www.aynu.edu.cn/"
+      }
+    ],
+    "country": "中国"
+  },
+  {
+    "university": "东北财经大学",
+    "province": "辽宁",
+    "country": "中国",
+    "school": "经济学院 / 高等经济研究院 (IAER)",
+    "position": "预聘制优秀博士教师 / Assistant Professor of Economics",
+    "ddl": "2026/12/31 (常年滚动)",
+    "college_url": "https://www.dufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478252"
+      },
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.dufe.edu.cn/"
+      },
+      {
+        "label": "学院官网直达",
+        "url": "https://econ.dufe.edu.cn/content_95758.html"
+      }
+    ]
+  },
+  {
+    "university": "东北财经大学",
+    "province": "辽宁",
+    "country": "中国",
+    "school": "金融学院 (School of Finance)",
+    "position": "金融学/金融工程专任教师 (Assistant Professor)",
+    "ddl": "2026/12/31 (常年滚动)",
+    "college_url": "https://www.dufe.edu.cn/",
+    "announcement_links": [
+      {
+        "label": "JOE直达",
+        "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478572"
+      },
+      {
+        "label": "人事处官方直达",
+        "url": "https://rsc.dufe.edu.cn/"
+      }
+    ]
+  }
+]

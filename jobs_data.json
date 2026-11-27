@@ -1,0 +1,768 @@
+[
+  {
+    "university": "北京大学 (Peking University)",
+    "region": "中国",
+    "city": "北京",
+    "school": "国家发展研究院 (NSD) / 中国经济研究中心",
+    "roleCategory": "助理教授",
+    "roleDetail": "Tenure-Track 助理教授 (国际轨)",
+    "fields": [
+      "微观经济理论",
+      "机制设计",
+      "行为与实验经济学",
+      "微观实证"
+    ],
+    "deadline": "每年 11 月底至 12 月初集中评审 (常年预审)",
+    "deadlineType": "fixed",
+    "url": "https://www.nsd.pku.edu.cn/",
+    "note": "国际轨招聘核心单位，通过 JOE 接收英文申请材料，重点招收数理微观与机制设计学者。"
+  },
+  {
+    "university": "北京大学 (Peking University)",
+    "region": "中国",
+    "city": "北京",
+    "school": "光华管理学院 (应用经济学系)",
+    "roleCategory": "助理教授",
+    "roleDetail": "Tenure-Track 助理教授",
+    "fields": [
+      "微观理论",
+      "行为经济学",
+      "产业组织",
+      "市场设计"
+    ],
+    "deadline": "每年 11 月中旬截止",
+    "deadlineType": "fixed",
+    "url": "https://www.gsm.pku.edu.cn/",
+    "note": "设有专职行为科学与经济学实验室，全英文申请流程。"
+  },
+  {
+    "university": "清华大学 (Tsinghua University)",
+    "region": "中国",
+    "city": "北京",
+    "school": "经济管理学院 (经济系)",
+    "roleCategory": "助理教授",
+    "roleDetail": "准聘助理教授 (Tenure-Track)",
+    "fields": [
+      "理论微观经济学",
+      "博弈论",
+      "机制设计",
+      "实验经济学"
+    ],
+    "deadline": "每年 11 月 30 日截止",
+    "deadlineType": "fixed",
+    "url": "https://www.sem.tsinghua.edu.cn/",
+    "note": "清华经管常年重点引进微观理论学者，提供全球一流科研支持。"
+  },
+  {
+    "university": "清华大学 (Tsinghua University)",
+    "region": "中国",
+    "city": "北京",
+    "school": "社会科学学院 (经济学研究所)",
+    "roleCategory": "助理教授",
+    "roleDetail": "助理教授 / 助理研究员 (事业编制/准聘轨)",
+    "fields": [
+      "理论经济学",
+      "西方经济学(微观)",
+      "数理经济学"
+    ],
+    "deadline": "分春季/秋季两批次申报",
+    "deadlineType": "rolling",
+    "url": "https://www.sk.tsinghua.edu.cn/",
+    "note": "通过清华大学教师招聘系统统一投递，理论经济学博士点直聘。"
+  },
+  {
+    "university": "中国人民大学 (Renmin University of China)",
+    "region": "中国",
+    "city": "北京",
+    "school": "经济学院 (School of Economics)",
+    "roleCategory": "助理教授",
+    "roleDetail": "准聘助理教授 (国际轨 + 编制考核)",
+    "fields": [
+      "微观经济学",
+      "行为与实验经济学 (JEL: C9, D01, D8)",
+      "博弈论"
+    ],
+    "deadline": "每年 12 月中旬初筛，常年接收",
+    "deadlineType": "rolling",
+    "url": "http://econ.ruc.edu.cn/",
+    "note": "设专岗支持实验与行为经济学团队建设，提供优质科研启动经费。"
+  },
+  {
+    "university": "复旦大学 (Fudan University)",
+    "region": "中国",
+    "city": "上海",
+    "school": "经济学院 (School of Economics)",
+    "roleCategory": "助理教授",
+    "roleDetail": "Tenure-Track 助理教授 / 青年副研究员",
+    "fields": [
+      "微观经济学理论",
+      "信息经济学",
+      "实验经济学",
+      "产业组织"
+    ],
+    "deadline": "每年 11 月底截止 (青年学者论坛滚动)",
+    "deadlineType": "rolling",
+    "url": "https://econ.fudan.edu.cn/",
+    "note": "光华青年学者论坛常年吸纳海外优秀博士，提供青年副研究员（事业编轨）及国际轨。"
+  },
+  {
+    "university": "上海交通大学 (SJTU)",
+    "region": "中国",
+    "city": "上海",
+    "school": "安泰经济与管理学院 (经济系)",
+    "roleCategory": "助理教授",
+    "roleDetail": "Tenure-Track 助理教授 / 专职科研岗",
+    "fields": [
+      "微观理论",
+      "市场设计",
+      "平台经济机制",
+      "实证微观计量"
+    ],
+    "deadline": "每年 11 月 30 日截止初审",
+    "deadlineType": "fixed",
+    "url": "https://www.acem.sjtu.edu.cn/",
+    "note": "上海交大安泰常年招收微观与机制设计学者，设有全额国际薪酬体系。"
+  },
+  {
+    "university": "浙江大学 (Zhejiang University)",
+    "region": "中国",
+    "city": "杭州",
+    "school": "经济学院 (School of Economics)",
+    "roleCategory": "助理教授",
+    "roleDetail": "百人计划研究员 / 准聘助理教授",
+    "fields": [
+      "理论微观经济学",
+      "博弈论",
+      "实验经济学",
+      "数字规则设计"
+    ],
+    "deadline": "每年 11 月底 (海外市场) / 全年滚动评审",
+    "deadlineType": "rolling",
+    "url": "http://www.crpe.zju.edu.cn/",
+    "note": "浙大“百人计划”提供长聘考核通道，提供丰厚住房补贴与独立 PI 待遇。"
+  },
+  {
+    "university": "南京大学 (Nanjing University)",
+    "region": "中国",
+    "city": "南京",
+    "school": "商学院 (经济学系)",
+    "roleCategory": "助理教授",
+    "roleDetail": "准聘助理教授 / 特任助理研究员",
+    "fields": [
+      "微观理论",
+      "行为经济学",
+      "契约与激励机制",
+      "数理经济"
+    ],
+    "deadline": "每年 12 月集中评审，特任岗随到随评",
+    "deadlineType": "rolling",
+    "url": "https://nubs.nju.edu.cn/",
+    "note": "特任助理研究员聘期满考核优秀直接转聘准聘副教授/副研究员。"
+  },
+  {
+    "university": "厦门大学 (Xiamen University)",
+    "region": "中国",
+    "city": "厦门",
+    "school": "王亚南经济研究院 (WISE) / 经济学院",
+    "roleCategory": "助理教授",
+    "roleDetail": "助理教授 (Tenure-Track) / 专任教师",
+    "fields": [
+      "实验经济学",
+      "行为经济学",
+      "微观理论",
+      "计量经济学"
+    ],
+    "deadline": "每年 12 月中旬截止申请",
+    "deadlineType": "fixed",
+    "url": "https://wise.xmu.edu.cn/",
+    "note": "建有福建省首个实验经济学重点实验室，微观计量与实验团队实力极强。"
+  },
+  {
+    "university": "南开大学 (Nankai University)",
+    "region": "中国",
+    "city": "天津",
+    "school": "经济学院 (教育部经济行为与政策模拟实验室)",
+    "roleCategory": "讲师/编制",
+    "roleDetail": "专任教师 (讲师/副教授) / 专职研究员",
+    "fields": [
+      "实验经济学",
+      "行为决策与博弈",
+      "微观模拟"
+    ],
+    "deadline": "全年常态化申报，春秋两季集中评审",
+    "deadlineType": "rolling",
+    "url": "https://economics.nankai.edu.cn/",
+    "note": "教育部首批哲学社会科学试点实验室，重点扶持实验与行为经济学青年骨干。"
+  },
+  {
+    "university": "武汉大学 (Wuhan University)",
+    "region": "中国",
+    "city": "武汉",
+    "school": "经济与管理学院 (数理经济与数理金融系)",
+    "roleCategory": "助理教授",
+    "roleDetail": "准聘制教师 (助理教授) / 弘毅博士后",
+    "fields": [
+      "数理经济学",
+      "微观经济理论",
+      "博弈与匹配",
+      "金融工程"
+    ],
+    "deadline": "每年 12 月至次年 1 月",
+    "deadlineType": "rolling",
+    "url": "https://ems.whu.edu.cn/",
+    "note": "武大数理经济系是国内数理理论与博弈论学术重镇，传统积淀深厚。"
+  },
+  {
+    "university": "华中科技大学 (HUST)",
+    "region": "中国",
+    "city": "武汉",
+    "school": "经济学院",
+    "roleCategory": "讲师/编制",
+    "roleDetail": "讲师 (助理教授) / 师资博士后",
+    "fields": [
+      "微观经济理论",
+      "产业组织理论",
+      "信息经济学"
+    ],
+    "deadline": "全年接受申报，定期面试",
+    "deadlineType": "rolling",
+    "url": "http://eco.hust.edu.cn/",
+    "note": "明确在招聘简章中列入微观经济理论与产业组织理论，考核后转入编制。"
+  },
+  {
+    "university": "中山大学 (Sun Yat-sen University)",
+    "region": "中国",
+    "city": "广州/深圳",
+    "school": "岭南学院 / 商学院",
+    "roleCategory": "助理教授",
+    "roleDetail": "百人计划助理教授 / 专职研究员",
+    "fields": [
+      "理论微观",
+      "博弈论与机制设计",
+      "行为与实验经济学"
+    ],
+    "deadline": "全年开放报名，定期组织答辩",
+    "deadlineType": "rolling",
+    "url": "https://lingnan.sysu.edu.cn/",
+    "note": "中山大学岭南学院全面国际轨运作，薪酬具有粤港澳大湾区竞争优势。"
+  },
+  {
+    "university": "西安交通大学 (XJTU)",
+    "region": "中国",
+    "city": "西安",
+    "school": "金禾经济研究中心",
+    "roleCategory": "助理教授",
+    "roleDetail": "全职助理教授 (Tenure-Track) / 专职科研",
+    "fields": [
+      "微观经济学",
+      "数理经济理论",
+      "实验经济学"
+    ],
+    "deadline": "常年接收，11-12月集中面试",
+    "deadlineType": "rolling",
+    "url": "http://jinhe.xjtu.edu.cn/",
+    "note": "纯学术导向中心，全英文微观理论体系教学，重点扶持理论发表。"
+  },
+  {
+    "university": "同济大学 (Tongji University)",
+    "region": "中国",
+    "city": "上海",
+    "school": "经济与管理学院 (经济系)",
+    "roleCategory": "助理教授",
+    "roleDetail": "助理教授 / 预聘制教职",
+    "fields": [
+      "微观理论",
+      "市场设计",
+      "城市与空间微观经济学"
+    ],
+    "deadline": "每年 11 月至 12 月底",
+    "deadlineType": "rolling",
+    "url": "https://sem.tongji.edu.cn/",
+    "note": "依托同济大学青年学者论坛常年引进优秀海内外青年学者。"
+  },
+  {
+    "university": "山东大学 (Shandong University)",
+    "region": "中国",
+    "city": "济南",
+    "school": "经济研究院 (Center for Economic Research)",
+    "roleCategory": "助理教授",
+    "roleDetail": "助理研究员 / 预聘制助理教授 (齐鲁青年学者)",
+    "fields": [
+      "制度经济学",
+      "微观理论",
+      "博弈论与实验",
+      "法经济学"
+    ],
+    "deadline": "全年滚动申请，分批次审核",
+    "deadlineType": "rolling",
+    "url": "https://cer.sdu.edu.cn/",
+    "note": "黄少安教授领衔的教育部重点科研基地，理论经济学与制度分析重镇。"
+  },
+  {
+    "university": "上海财经大学 (SUFE)",
+    "region": "中国",
+    "city": "上海",
+    "school": "经济学院 (School of Economics)",
+    "roleCategory": "助理教授",
+    "roleDetail": "常任轨 (Tenure-Track) 助理教授",
+    "fields": [
+      "微观经济学理论",
+      "市场设计",
+      "拍卖与机制设计",
+      "实验经济学"
+    ],
+    "deadline": "每年 11 月中旬 (常年接收简历)",
+    "deadlineType": "fixed",
+    "url": "https://econ.sufe.edu.cn/",
+    "note": "国内微观理论发表实力最强的高校之一，国内常任轨（常任制教师）发源地。"
+  },
+  {
+    "university": "中央财经大学 (CUFE)",
+    "region": "中国",
+    "city": "北京",
+    "school": "经济学院 / 中国经济与管理研究院 (CEMA)",
+    "roleCategory": "助理教授",
+    "roleDetail": "助理教授 / 专任教师 (事业编制/预聘)",
+    "fields": [
+      "微观理论",
+      "行为经济学",
+      "数字经济机制",
+      "应用微观"
+    ],
+    "deadline": "分批次进行 (通常 11 月至次年 3 月)",
+    "deadlineType": "rolling",
+    "url": "https://econ.cufe.edu.cn/",
+    "note": "国家首批一流经济学科，提供中央部属高校事业编制保障与科研配套。"
+  },
+  {
+    "university": "对外经济贸易大学 (UIBE)",
+    "region": "中国",
+    "city": "北京",
+    "school": "国际经济贸易学院",
+    "roleCategory": "助理教授",
+    "roleDetail": "预聘制助理教授 / 专任讲师",
+    "fields": [
+      "微观经济理论",
+      "博弈论与契约",
+      "国际微观产业组织"
+    ],
+    "deadline": "每年 11 月下旬截止",
+    "deadlineType": "fixed",
+    "url": "http://site.uibe.edu.cn/",
+    "note": "设有专职微观与应用理论团队，提供国际化预聘考核通道。"
+  },
+  {
+    "university": "西南财经大学 (SWUFE)",
+    "region": "中国",
+    "city": "成都",
+    "school": "经济与管理研究院 (RIEM) / 经济学院",
+    "roleCategory": "助理教授",
+    "roleDetail": "Tenure-Track 助理教授 / 编制教职",
+    "fields": [
+      "微观经济理论",
+      "行为与实验经济学",
+      "机制设计"
+    ],
+    "deadline": "每年 11 月至 12 月底集中评审",
+    "deadlineType": "fixed",
+    "url": "https://riem.swufe.edu.cn/",
+    "note": "RIEM 实行国际通行 Tenure-Track 机制，全英文科研交流环境。"
+  },
+  {
+    "university": "中南财经政法大学 (ZUEL)",
+    "region": "中国",
+    "city": "武汉",
+    "school": "经济学院 / 文澜学院",
+    "roleCategory": "助理教授",
+    "roleDetail": "文澜青年学者 / 助理教授",
+    "fields": [
+      "理论微观经济学",
+      "博弈论与实验",
+      "数理统计"
+    ],
+    "deadline": "常年接收申请，定期面试",
+    "deadlineType": "rolling",
+    "url": "https://wlxy.zuel.edu.cn/",
+    "note": "文澜学院为纯国际轨运作实验特区，高标准科研奖励与年薪制。"
+  },
+  {
+    "university": "东北财经大学 (DUFE)",
+    "region": "中国",
+    "city": "大连",
+    "school": "经济学院 / 现代供应链与市场设计研究团队",
+    "roleCategory": "讲师/编制",
+    "roleDetail": "骨干专任教师 (事业编制)",
+    "fields": [
+      "市场设计",
+      "微观经济理论",
+      "产业组织与规制"
+    ],
+    "deadline": "滚动招收，随到随面",
+    "deadlineType": "rolling",
+    "url": "https://se.dufe.edu.cn/",
+    "note": "老牌财经强校，在产业组织理论与市场设计领域设有专项科研课题组。"
+  },
+  {
+    "university": "江西财经大学 (JUFE)",
+    "region": "中国",
+    "city": "南昌",
+    "school": "经济学院 / 规制与竞争研究中心",
+    "roleCategory": "讲师/编制",
+    "roleDetail": "专任教学科研人员 (事业编制)",
+    "fields": [
+      "博弈论",
+      "微观规制与反垄断",
+      "微观经济理论"
+    ],
+    "deadline": "全年招收，按季度考核",
+    "deadlineType": "rolling",
+    "url": "https://ec.jxufe.edu.cn/",
+    "note": "提供直接进事业编制通道，配套数十万安家费及科研启动金。"
+  },
+  {
+    "university": "香港中文大学 (深圳) (CUHK-SZ)",
+    "region": "中国",
+    "city": "深圳",
+    "school": "经管学院 (School of Management and Economics)",
+    "roleCategory": "助理教授",
+    "roleDetail": "Tenure-Track Assistant Professor",
+    "fields": [
+      "微观经济理论",
+      "市场设计与匹配",
+      "机制设计",
+      "信息经济学"
+    ],
+    "deadline": "每年 11 月下旬截止 (AEA JOE 统一投递)",
+    "deadlineType": "fixed",
+    "url": "https://sme.cuhk.edu.cn/",
+    "note": "全面接轨香港中文大学本部薪酬与长聘标准，微观理论与博弈论学者聚集。"
+  },
+  {
+    "university": "香港科技大学 (广州) (HKUST-GZ)",
+    "region": "中国",
+    "city": "广州",
+    "school": "社会枢纽 (Society Hub) / 创新创业与公共政策学域",
+    "roleCategory": "助理教授",
+    "roleDetail": "Tenure-Track Assistant Professor",
+    "fields": [
+      "市场设计",
+      "匹配理论与算法",
+      "实验经济学",
+      "数字规则"
+    ],
+    "deadline": "全年常态化评审",
+    "deadlineType": "rolling",
+    "url": "https://hkust-gz.edu.cn/",
+    "note": "高度强调经济学与计算机/人工智能交叉，对市场设计与算法机制设计极度欢迎。"
+  },
+  {
+    "university": "澳门大学 (University of Macau)",
+    "region": "中国",
+    "city": "澳门",
+    "school": "社会科学学院 (经济学系)",
+    "roleCategory": "助理教授",
+    "roleDetail": "Assistant Professor in Economics",
+    "fields": [
+      "微观经济学",
+      "微观经济理论",
+      "实验经济学"
+    ],
+    "deadline": "专项批次集中评审 (通常每年 12 月初)",
+    "deadlineType": "fixed",
+    "url": "https://fss.um.edu.mo/econ/",
+    "note": "国际化公立大学，享受免税薪资待遇与充足科研经费支持。"
+  },
+  {
+    "university": "深圳大学 (Shenzhen University)",
+    "region": "中国",
+    "city": "深圳",
+    "school": "经济学院",
+    "roleCategory": "助理教授",
+    "roleDetail": "预聘-长聘制助理教授 / 博士后",
+    "fields": [
+      "微观理论",
+      "行为经济学",
+      "数字机制"
+    ],
+    "deadline": "全年常态化引进",
+    "deadlineType": "rolling",
+    "url": "https://bs.szu.edu.cn/",
+    "note": "深圳市特聘人才计划资助，起薪高，配套市区两级科研补贴。"
+  },
+  {
+    "university": "波恩大学 (University of Bonn)",
+    "region": "欧洲",
+    "city": "德国 波恩",
+    "school": "微观经济学研究所 / ECONtribute 卓越集群",
+    "roleCategory": "博士后",
+    "roleDetail": "Postdoc in Microeconomic Theory",
+    "fields": [
+      "微观理论",
+      "市场设计",
+      "匹配理论",
+      "机制设计与算法"
+    ],
+    "deadline": "每年 1 月 31 日 (秋季入职)",
+    "deadlineType": "fixed",
+    "url": "https://www.econ.uni-bonn.de/en",
+    "note": "全球市场设计与微观理论教父级中心（Benny Moldovanu 团队），3年全额资助独立博后。"
+  },
+  {
+    "university": "苏黎世大学 (University of Zurich, UZH)",
+    "region": "欧洲",
+    "city": "瑞士 苏黎世",
+    "school": "经济学系 (Department of Economics)",
+    "roleCategory": "博士后",
+    "roleDetail": "Postdoc in Behavioral & Experimental Economics",
+    "fields": [
+      "实验经济学",
+      "行为经济学",
+      "神经决策",
+      "市场设计"
+    ],
+    "deadline": "每年 12 月至 1 月 (常年滚动接收)",
+    "deadlineType": "rolling",
+    "url": "https://www.econ.uzh.ch/en.html",
+    "note": "Ernst Fehr 与 Nick Netzer 领衔，全球实验与行为经济学殿堂，欧洲顶薪。"
+  },
+  {
+    "university": "图卢兹经济学院 (TSE)",
+    "region": "欧洲",
+    "city": "法国 图卢兹",
+    "school": "Toulouse School of Economics",
+    "roleCategory": "博士后",
+    "roleDetail": "Postdoctoral Research Fellowship in Economics",
+    "fields": [
+      "契约理论",
+      "产业组织理论",
+      "信息与机制设计",
+      "微观理论"
+    ],
+    "deadline": "每年 1 月 15 日",
+    "deadlineType": "fixed",
+    "url": "https://www.tse-fr.eu/",
+    "note": "诺奖得主让·梯若尔 (Jean Tirole) 所在机构，全球微观契约理论圣殿。"
+  },
+  {
+    "university": "巴黎经济学院 (Paris School of Economics, PSE)",
+    "region": "欧洲",
+    "city": "法国 巴黎",
+    "school": "PSE Research Center",
+    "roleCategory": "博士后",
+    "roleDetail": "Postdoctoral Fellow in Economic Theory",
+    "fields": [
+      "微观理论",
+      "博弈论",
+      "社会选择与匹配理论"
+    ],
+    "deadline": "每年 1 月 10 日",
+    "deadlineType": "fixed",
+    "url": "https://www.parisschoolofeconomics.eu/en/",
+    "note": "欧洲顶尖联合经济科研体，提供浓厚跨校学术研讨会网络。"
+  },
+  {
+    "university": "曼海姆大学 & ZEW 经济研究中心",
+    "region": "欧洲",
+    "city": "德国 曼海姆",
+    "school": "ZEW Co-Design / 经济系",
+    "roleCategory": "博士后",
+    "roleDetail": "Postdoc in Organisational Design & Field Experiments",
+    "fields": [
+      "市场与组织设计",
+      "实地实验 (RCT)",
+      "微观理论"
+    ],
+    "deadline": "每年 12 月中旬至 1 月",
+    "deadlineType": "rolling",
+    "url": "https://www.zew.de/en/careers",
+    "note": "TV-L E14 德国公职研究员标准，微观机制与企业实地实验融合项目。"
+  },
+  {
+    "university": "丹麦奥胡斯大学 (Aarhus University)",
+    "region": "欧洲",
+    "city": "丹麦 奥胡斯",
+    "school": "经济与商业学院 / 独立研究基金课题组",
+    "roleCategory": "博士后",
+    "roleDetail": "Post-Doctoral Fellowship (Decision & Micro Theory)",
+    "fields": [
+      "微观理论",
+      "决策理论 (Decision Theory)",
+      "博弈论"
+    ],
+    "deadline": "每年 1 月 31 日",
+    "deadlineType": "fixed",
+    "url": "https://econ.au.dk/en/",
+    "note": "丹麦独立研究基金重大课题资助，提供长达 3-4 年的全额资助纯科研岗。"
+  },
+  {
+    "university": "挪威统计局 (SSB) & 挪威经济学院 (NHH)",
+    "region": "欧洲",
+    "city": "挪威 奥斯陆/卑尔根",
+    "school": "MatchEd 匹配机制研究项目组",
+    "roleCategory": "博士后",
+    "roleDetail": "Postdoctoral Researcher (MatchEd 集中匹配理论)",
+    "fields": [
+      "匹配理论",
+      "集中择校与录取机制 (School Choice)",
+      "实证微观"
+    ],
+    "deadline": "每年 1 月中旬",
+    "deadlineType": "fixed",
+    "url": "https://www.ssb.no/en",
+    "note": "专攻双边匹配算法与择校机制设计的实证检验，年薪 65 万挪威克朗。"
+  },
+  {
+    "university": "芬兰阿尔托大学 (Aalto University)",
+    "region": "欧洲",
+    "city": "芬兰 赫尔辛基",
+    "school": "经济学系 / ERC 专项研究组",
+    "roleCategory": "博士后",
+    "roleDetail": "Postdoc in Information Economics & Micro Theory",
+    "fields": [
+      "微观理论",
+      "信息经济学",
+      "学习模型 (Learning Theory)"
+    ],
+    "deadline": "每年 12 月底截止",
+    "deadlineType": "fixed",
+    "url": "https://www.aalto.fi/en/department-of-economics",
+    "note": "欧盟欧洲研究委员会 ERC Starting Grant 全额出资理论博后。"
+  },
+  {
+    "university": "英国华威大学 (University of Warwick)",
+    "region": "欧洲",
+    "city": "英国 考文垂",
+    "school": "经济系 / CRETA (理论与应用中心) & BEAR 实验中心",
+    "roleCategory": "博士后",
+    "roleDetail": "Research Fellow in Economic Theory / Experiments",
+    "fields": [
+      "微观理论",
+      "博弈论",
+      "实验经济学",
+      "行为决策"
+    ],
+    "deadline": "每年 1 月底通过 jobs.ac.uk 统一招募",
+    "deadlineType": "fixed",
+    "url": "https://warwick.ac.uk/fac/soc/economics/",
+    "note": "英国学术界经济理论与行为实验重镇，提供英格兰 Grade 7/8 级薪酬。"
+  },
+  {
+    "university": "英国牛津大学 (University of Oxford)",
+    "region": "欧洲",
+    "city": "英国 牛津",
+    "school": "经济系 (Department of Economics)",
+    "roleCategory": "博士后",
+    "roleDetail": "Postdoctoral Research Fellow in Microeconomic Theory",
+    "fields": [
+      "微观理论",
+      "博弈论",
+      "市场设计",
+      "公共机制"
+    ],
+    "deadline": "每年 12 月至次年 1 月初",
+    "deadlineType": "fixed",
+    "url": "https://www.economics.ox.ac.uk/",
+    "note": "牛津大学理论组设有专职博后席位与学院 Junior Research Fellowship。"
+  },
+  {
+    "university": "荷兰蒂尔堡大学 (Tilburg University)",
+    "region": "欧洲",
+    "city": "荷兰 蒂尔堡",
+    "school": "经济系 (CentER 经济研究中心)",
+    "roleCategory": "博士后",
+    "roleDetail": "Postdoc in Microeconomics / Behavioral Experiments",
+    "fields": [
+      "微观理论",
+      "实验经济学",
+      "行为博弈"
+    ],
+    "deadline": "每年 1 月 15 日",
+    "deadlineType": "fixed",
+    "url": "https://www.tilburguniversity.edu/",
+    "note": "欧洲顶级经济学研讨中心 CentER 所在地，常年滚动设博后岗位。"
+  },
+  {
+    "university": "女王大学 (Queen's University)",
+    "region": "加拿大",
+    "city": "加拿大 金斯顿",
+    "school": "经济系 (Department of Economics)",
+    "roleCategory": "博士后",
+    "roleDetail": "Weatherall Postdoctoral Fellowship",
+    "fields": [
+      "微观经济理论",
+      "应用微观与计量",
+      "实验与行为"
+    ],
+    "deadline": "每年 1 月 15 日截止申请",
+    "deadlineType": "fixed",
+    "url": "https://www.econ.queensu.ca/",
+    "note": "加拿大声誉最高的经济学博后，年薪 70,000 - 75,000 CAD，可续聘至第 2 年。"
+  },
+  {
+    "university": "多伦多大学 (University of Toronto)",
+    "region": "加拿大",
+    "city": "加拿大 多伦多",
+    "school": "经济系 (Department of Economics)",
+    "roleCategory": "博士后",
+    "roleDetail": "Postdoctoral Fellow in Micro Theory & Mechanism",
+    "fields": [
+      "微观理论",
+      "博弈论 (Colin Stewart 组)",
+      "实验经济学"
+    ],
+    "deadline": "每年 1 月底完成初审",
+    "deadlineType": "rolling",
+    "url": "https://www.economics.utoronto.ca/",
+    "note": "全加规模最大的理论经济系，设有专职系级 Postdoctoral Fellow。"
+  },
+  {
+    "university": "英属哥伦比亚大学 (UBC)",
+    "region": "加拿大",
+    "city": "加拿大 温哥华",
+    "school": "温哥华经济学院 (Vancouver School of Economics - VSE)",
+    "roleCategory": "博士后",
+    "roleDetail": "VSE Postdoctoral Research Fellow",
+    "fields": [
+      "匹配理论",
+      "市场设计",
+      "公共选择与微观机制"
+    ],
+    "deadline": "每年 12 月底至 1 月中旬",
+    "deadlineType": "rolling",
+    "url": "https://economics.ubc.ca/",
+    "note": "VSE 拥有顶尖微观理论学者集群，提供丰厚独立研究津贴。"
+  },
+  {
+    "university": "CIREQ (蒙特利尔数量经济学跨校联合中心)",
+    "region": "加拿大",
+    "city": "加拿大 蒙特利尔",
+    "school": "麦吉尔大学 & 蒙特利尔大学联合理论中心",
+    "roleCategory": "博士后",
+    "roleDetail": "CIREQ Postdoctoral Fellowship in Economic Theory",
+    "fields": [
+      "微观理论",
+      "博弈论与机制设计",
+      "数理经济学"
+    ],
+    "deadline": "每年 1 月中旬截止",
+    "deadlineType": "fixed",
+    "url": "https://www.cireqmontreal.com/",
+    "note": "加拿大魁北克顶尖理论联合体，重点资助博弈论与机制设计方向新博士。"
+  },
+  {
+    "university": "西安大略大学 (Western University)",
+    "region": "加拿大",
+    "city": "加拿大 伦敦",
+    "school": "经济学系 (Department of Economics)",
+    "roleCategory": "博士后",
+    "roleDetail": "Postdoctoral Fellow in Microeconomics",
+    "fields": [
+      "微观理论",
+      "劳动与市场搜索理论 (Search & Matching)"
+    ],
+    "deadline": "每年 1 月底",
+    "deadlineType": "rolling",
+    "url": "https://economics.uwo.ca/",
+    "note": "搜索与匹配理论（Search & Matching）传统强系，导师科研课题全额出资。"
+  }
+]
