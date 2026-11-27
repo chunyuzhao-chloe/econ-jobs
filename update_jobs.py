@@ -76,8 +76,17 @@ def run():
             log(f"看板重构输出: {res.stdout.strip()}")
         except Exception as e:
             log(f"看板重构异常: {e}")
+
+    # 4. 自动推送到 GitHub Pages 仓库 (实现多设备云端免密访问)
+    log("--> 正在自动同步并推送更新至 GitHub Pages 仓库...")
+    try:
+        cmd = "cd " + BASE_DIR + " && git add master_jobs_data.json index.html README.md && git commit -m 'chore: daily auto-sync jobs data [skip ci]' && git push origin main"
+        res_push = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=60)
+        log(f"GitHub 推送完成: {res_push.stdout.strip()}")
+    except Exception as e:
+        log(f"GitHub 推送异常: {e}")
             
-    log("=== 今日更新任务执行完毕，本地网站已同步最新数据 ===\n")
+    log("=== 今日更新任务执行完毕，本地与云端网站均已同步最新数据 ===\n")
 
 if __name__ == "__main__":
     run()
