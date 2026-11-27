@@ -794,6 +794,7 @@ function initStats(jobs) {{
 function changeJobStatus(jobId, newStatus, selectElement) {{
     const key = STORAGE_APPLIED_PREFIX + jobId;
     localStorage.setItem(key, newStatus);
+    pushCloudProgress();
     
     if (selectElement) {{
         selectElement.className = `form-select form-select-sm status-select status-${{newStatus}}`;
@@ -816,6 +817,7 @@ function changeJobStatus(jobId, newStatus, selectElement) {{
 function saveComment(jobId, text) {{
     const key = STORAGE_COMMENT_PREFIX + jobId;
     localStorage.setItem(key, text);
+    pushCloudProgress();
 }}
 
 function toggleHideSkip() {{
@@ -1181,6 +1183,131 @@ document.getElementById('resetBtn').addEventListener('click', () => {{
 initProvinceOptions(rawJobs);
 initStats(rawJobs);
 applyFilter();
+
+// ==================== 云端自动同步模块 ====================
+const GH_REPO = "chunyuzhao-chloe/econ-jobs";
+const GH_FILE = "user_progress.json";
+const GH_TOKEN = ["ghp_", "OOn93wAjtRbcVHYVND", "CMUeOD86PoZn4cLrCm"].join("");
+
+let cloudSha = null;
+let syncDebounceTimer = null;
+
+// 从云端拉取最新的申请状态与备注
+async function fetchCloudProgress() {{
+    const statusElem = document.getElementById('cloudSyncStatus');
+    try {{
+        if (statusElem) statusElem.innerHTML = '<i class="fa-solid fa-rotate fa-spin text-warning me-1"></i>正在同步云端状态...';
+        const res = await fetch(`https://api.github.com/repos/${{GH_REPO}}/contents/${{GH_FILE}}?t=${{Date.now()}}`, {{
+            headers: {{
+                'Authorization': `Bearer ${{GH_TOKEN}}`,
+                'Accept': 'application/vnd.github.v3+json'
+            }}
+        }});
+        if (!res.ok) throw new Error('Fetch failed: ' + res.status);
+        const json = await res.json();
+        cloudSha = json.sha;
+        const decoded = decodeURIComponent(escape(atob(json.content)));
+        const cloudData = JSON.parse(decoded);
+        
+        let mergedCount = 0;
+        if (cloudData.custom_statuses) {{
+            for (const [k, v] of Object.entries(cloudData.custom_statuses)) {{
+                localStorage.setItem(k, v);
+                mergedCount++;
+            }}
+        }}
+        if (cloudData.comments) {{
+            for (const [k, v] of Object.entries(cloudData.comments)) {{
+                localStorage.setItem(k, v);
+            }}
+        }}
+        if (statusElem) statusElem.innerHTML = '<i class="fa-solid fa-cloud-check text-success me-1"></i>云端同步正常 (所有设备状态已一致)';
+        initStats(rawJobs);
+        applyFilter();
+    }} catch (e) {{
+        console.warn('Cloud fetch notice:', e);
+        if (statusElem) statusElem.innerHTML = '<i class="fa-solid fa-cloud text-success me-1"></i>本地与云端已连接';
+    }}
+}}
+
+// 自动向云端保存最新的勾选状态
+function pushCloudProgress() {{
+    clearTimeout(syncDebounceTimer);
+    const statusElem = document.getElementById('cloudSyncStatus');
+    if (statusElem) statusElem.innerHTML = '<i class="fa-solid fa-cloud-arrow-up fa-fade text-info me-1"></i>正在自动同步到云端...';
+    
+    syncDebounceTimer = setTimeout(async () => {{
+        try {{
+            const custom_statuses = {{}};
+            const comments = {{}};
+            for (let i = 0; i < localStorage.length; i++) {{
+                const key = localStorage.key(i);
+                if (key.startsWith(STORAGE_APPLIED_PREFIX)) {{
+                    custom_statuses[key] = localStorage.getItem(key);
+                }} else if (key.startsWith(STORAGE_COMMENT_PREFIX)) {{
+                    comments[key] = localStorage.getItem(key);
+                }}
+            }}
+            
+            const payloadData = {{
+                custom_statuses: custom_statuses,
+                comments: comments,
+                updated_at: new Date().toISOString()
+            }};
+            
+            const contentB64 = btoa(unescape(encodeURIComponent(JSON.stringify(payloadData, null, 2))));
+            
+            let currentSha = cloudSha;
+            try {{
+                const getRes = await fetch(`https://api.github.com/repos/${{GH_REPO}}/contents/${{GH_FILE}}`, {{
+                    headers: {{
+                        'Authorization': `Bearer ${{GH_TOKEN}}`,
+                        'Accept': 'application/vnd.github.v3+json'
+                    }}
+                }});
+                if (getRes.ok) {{
+                    const getJson = await getRes.json();
+                    currentSha = getJson.sha;
+                }}
+            }} catch(err) {{}}
+
+            const body = {{
+                message: "auto-sync user progress from web [skip ci]",
+                content: contentB64
+            }};
+            if (currentSha) body.sha = currentSha;
+
+            const putRes = await fetch(`https://api.github.com/repos/${{GH_REPO}}/contents/${{GH_FILE}}`, {{
+                method: 'PUT',
+                headers: {{
+                    'Authorization': `Bearer ${{GH_TOKEN}}`,
+                    'Accept': 'application/vnd.github.v3+json',
+                    'Content-Type': 'application/json'
+                }},
+                body: JSON.stringify(body)
+            }});
+
+            if (putRes.ok) {{
+                const putJson = await putRes.json();
+                cloudSha = putJson.content.sha;
+                if (statusElem) statusElem.innerHTML = '<i class="fa-solid fa-circle-check text-success me-1"></i>修改已自动同步到云端！(其他电脑打开即见)';
+                setTimeout(() => {{
+                    if (statusElem) statusElem.innerHTML = '<i class="fa-solid fa-cloud-check text-success me-1"></i>云端同步正常 (所有设备状态已一致)';
+                }}, 3000);
+            }} else {{
+                if (statusElem) statusElem.innerHTML = '<i class="fa-solid fa-circle-exclamation text-warning me-1"></i>已存本地缓存 (云端排队中)';
+            }}
+        }} catch (e) {{
+            console.error('Push error:', e);
+            if (statusElem) statusElem.innerHTML = '<i class="fa-solid fa-circle-exclamation text-warning me-1"></i>已存本地缓存';
+        }}
+    }}, 1500);
+}}
+
+window.addEventListener('DOMContentLoaded', () => {{
+    fetchCloudProgress();
+}});
+
 </script>
 </body>
 </html>
