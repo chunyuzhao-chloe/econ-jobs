@@ -491,6 +491,11 @@ html_content = f'''<!DOCTYPE html>
                     <i class="fa-solid fa-bolt me-1"></i>只看新更
                 </button>
                 <button id="resetBtn" class="btn btn-sm btn-outline-secondary px-2" title="重置全部筛选"><i class="fa-solid fa-rotate-left"></i> 重置</button>
+                <button class="btn btn-sm btn-outline-primary px-2" onclick="exportUserData()" title="导出我的投递与备注数据"><i class="fa-solid fa-download me-1"></i>备份</button>
+                <label class="btn btn-sm btn-outline-primary px-2 mb-0" style="cursor:pointer;" title="在另一台设备导入我的投递与备注">
+                    <i class="fa-solid fa-upload me-1"></i>恢复
+                    <input type="file" id="importFile" style="display:none;" onchange="importUserData(event)">
+                </label>
             </div>
         </div>
 
@@ -692,10 +697,16 @@ function initProvinceOptions(jobs) {{
 
 function getJobStatus(jobId, job) {{
     const val = localStorage.getItem(STORAGE_APPLIED_PREFIX + jobId);
-    if (val === 'true' || val === 'applied') return 'applied';
-    if (val === 'skip' || val === 'ignored') return 'skip';
-    if (val === 'unapplied') return 'unapplied';
-    if (job && (job.default_status === 'applied' || job.applied === true)) return 'applied';
+    if (val !== null && val !== undefined && val !== '') {{
+        if (val === 'true' || val === 'applied') return 'applied';
+        if (val === 'skip' || val === 'ignored') return 'skip';
+        if (val === 'unapplied') return 'unapplied';
+    }}
+    // 如果本地没有手动改过，坚决采用底层数据库内置的状态
+    if (job) {{
+        if (job.default_status === 'applied' || job.applied === true) return 'applied';
+        if (job.default_status === 'skip') return 'skip';
+    }}
     return 'unapplied';
 }}
 
