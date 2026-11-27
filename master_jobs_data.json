@@ -15,7 +15,7 @@
     "college_url": "",
     "province": "北京",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "北京大学",
@@ -46,7 +46,7 @@
     "college_url": "",
     "province": "北京",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "复旦大学",
@@ -77,7 +77,7 @@
     "college_url": "",
     "province": "上海",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "中国人民大学",
@@ -108,7 +108,7 @@
     "college_url": "",
     "province": "北京",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "南开大学",
@@ -135,7 +135,7 @@
     "college_url": "",
     "province": "天津",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "中山大学",
@@ -292,7 +292,7 @@
     "college_url": "",
     "province": "江西",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "首都经济贸易大学",
@@ -327,7 +327,7 @@
     "college_url": "",
     "province": "北京",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "default_status": "applied",
     "materials": "CV, Research Papers, Job Market Paper, 3 Reference Letters"
   },
@@ -347,7 +347,7 @@
     "college_url": "",
     "province": "湖北",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "杭州电子科技大学",
@@ -401,7 +401,7 @@
     "college_url": "",
     "province": "广东",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "重庆工商大学",
@@ -428,7 +428,7 @@
     "college_url": "",
     "province": "重庆",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "安徽财经大学",
@@ -455,7 +455,7 @@
     "college_url": "",
     "province": "安徽",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "青岛大学",
@@ -767,7 +767,7 @@
     "college_url": "",
     "province": "河北",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "河北工业大学",
@@ -867,7 +867,7 @@
     "college_url": "",
     "province": "安徽",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "铜陵学院",
@@ -975,7 +975,7 @@
       }
     ],
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "山东工商学院",
@@ -1202,7 +1202,7 @@
     ],
     "city": "成都",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "default_status": "skip",
     "ref_letters_separate": "是",
     "apply_method": "邮箱: ies@swufe.edu.cn",
@@ -1269,7 +1269,7 @@
     ],
     "city": "武汉",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "对外经济贸易大学",
@@ -1408,7 +1408,7 @@
     ],
     "city": "广州",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "default_status": "applied",
     "ref_letters_separate": "否",
     "apply_method": "AEA-JOE系统 / 邮箱: iesr_job@126.com",
@@ -1444,7 +1444,7 @@
     ],
     "city": "北京",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "default_status": "applied",
     "ref_letters_separate": "否",
     "apply_method": "AEA-JOE系统",
@@ -1492,7 +1492,7 @@
     ],
     "city": "成都",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "default_status": "applied",
     "ref_letters_separate": "是",
     "apply_method": "邮箱申请: recruit@swufe.edu.cn",
@@ -1559,7 +1559,7 @@
     ],
     "city": "成都",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "default_status": "applied",
     "ref_letters_separate": "否",
     "apply_method": "AEA-JOE系统",
@@ -2033,7 +2033,7 @@
     ],
     "city": "宁波",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "中欧国际工商学院",
@@ -2060,7 +2060,7 @@
     ],
     "city": "上海",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "昆山杜克大学",
@@ -2095,7 +2095,7 @@
     ],
     "city": "苏州 (昆山)",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "中国科学院",
@@ -2149,7 +2149,7 @@
     ],
     "city": "苏州 (昆山)",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "长江商学院",
@@ -2234,7 +2234,7 @@
     ],
     "city": "上海",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "香港金融管理局",
@@ -2261,7 +2261,7 @@
     ],
     "city": "香港",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "南京大学",
@@ -2292,7 +2292,7 @@
     ],
     "city": "南京",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "北京大学",
@@ -2323,7 +2323,7 @@
     ],
     "city": "北京",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "北京大学",
@@ -2354,7 +2354,7 @@
     ],
     "city": "北京",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "北京大学",
@@ -2385,7 +2385,7 @@
     ],
     "city": "北京",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "中国人民大学",
@@ -2416,7 +2416,7 @@
     ],
     "city": "北京",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "中国人民大学",
@@ -2455,7 +2455,7 @@
     ],
     "city": "北京",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "北京大学",
@@ -2486,7 +2486,7 @@
     ],
     "city": "北京",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "上海交通大学",
@@ -2517,7 +2517,7 @@
     ],
     "city": "上海",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "上海大学",
@@ -2826,7 +2826,7 @@
     ],
     "city": "上海",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "女王大学",
@@ -3483,7 +3483,7 @@
     ],
     "city": "南宁",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "嘉兴大学",
@@ -3513,7 +3513,7 @@
     ],
     "city": "嘉兴",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "常州大学",
@@ -3543,7 +3543,7 @@
     ],
     "city": "常州",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "九江学院",
@@ -3573,7 +3573,7 @@
     ],
     "city": "九江",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "四川大学",
@@ -3603,7 +3603,7 @@
     ],
     "city": "成都",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "西南交通大学",
@@ -3889,7 +3889,7 @@
     ],
     "city": "天津",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "天津大学",
@@ -3953,7 +3953,7 @@
     ],
     "city": "天津",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "公开招聘系统在线申报 (https://zp.tust.edu.cn) 并联系学院樊老师 (022-60602012 / fanyimo@tust.edu.cn)",
     "contact": "经济与管理学院樊老师 022-60602012 / fanyimo@tust.edu.cn"
   },
@@ -4067,7 +4067,7 @@
     ],
     "city": "贵阳",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "西北农林科技大学",
@@ -4481,7 +4481,7 @@
     ],
     "city": "郑州",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "河南师范大学",
@@ -5107,7 +5107,7 @@
     ],
     "city": "韶关",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "岭南师范学院",
@@ -6545,7 +6545,7 @@
     "country": "中国",
     "city": "济南",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "暨南大学",
@@ -6571,7 +6571,7 @@
     "country": "中国",
     "city": "广州",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "洛阳师范学院",
@@ -6669,7 +6669,7 @@
     ],
     "city": "大连",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "default_status": "applied",
     "ref_letters_separate": "否",
     "apply_method": "AEA-JOE系统",
@@ -6696,7 +6696,7 @@
     ],
     "city": "大连",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "阿尔托大学 (Aalto University)",
@@ -6723,7 +6723,7 @@
     ],
     "url": "https://econjobmarket.org/positions/13032",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/13032"
   },
   {
@@ -6747,7 +6747,7 @@
     ],
     "url": "https://econjobmarket.org/positions/13061",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/13061"
   },
   {
@@ -6771,7 +6771,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12463",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12463"
   },
   {
@@ -6795,7 +6795,7 @@
     ],
     "url": "https://econjobmarket.org/positions/13062",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/13062"
   },
   {
@@ -6819,7 +6819,7 @@
     ],
     "url": "https://econjobmarket.org/positions/13031",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/13031"
   },
   {
@@ -6843,7 +6843,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12956",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12956"
   },
   {
@@ -6867,7 +6867,7 @@
     ],
     "url": "https://econjobmarket.org/positions/13052",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/13052"
   },
   {
@@ -6891,7 +6891,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12670",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12670"
   },
   {
@@ -6915,7 +6915,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12672",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12672"
   },
   {
@@ -6939,7 +6939,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12485",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12485"
   },
   {
@@ -6963,7 +6963,7 @@
     ],
     "url": "https://econjobmarket.org/positions/13000",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/13000"
   },
   {
@@ -6987,7 +6987,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12679",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12679"
   },
   {
@@ -7011,7 +7011,7 @@
     ],
     "url": "https://econjobmarket.org/positions/13010",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/13010"
   },
   {
@@ -7035,7 +7035,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12922",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12922"
   },
   {
@@ -7059,7 +7059,7 @@
     ],
     "url": "https://econjobmarket.org/positions/13014",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/13014"
   },
   {
@@ -7083,7 +7083,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12786",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12786"
   },
   {
@@ -7107,7 +7107,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12978",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12978"
   },
   {
@@ -7131,7 +7131,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12893",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12893"
   },
   {
@@ -7159,7 +7159,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12895",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "NHH Jobbnorge网申系统直投",
     "comment": "已投递 (行为与实验经济学 FAIR: Fairness, Inequality and Rationality)",
     "default_status": "applied"
@@ -7185,7 +7185,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12780",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12780"
   },
   {
@@ -7209,7 +7209,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12737",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12737"
   },
   {
@@ -7233,7 +7233,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12764",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12764"
   },
   {
@@ -7257,7 +7257,7 @@
     ],
     "url": "https://econjobmarket.org/positions/12928",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/12928"
   },
   {
@@ -7277,7 +7277,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/408414/global-search-for-excellence-the-90-scholars-for-90th-anniversary-strategic-hiring-scheme/?LinkSource=TopJob",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递"
   },
   {
@@ -7297,7 +7297,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/417862/post-doctoral-researcher-school-of-business/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递 / 薪资: €47,273 p.a."
   },
   {
@@ -7317,7 +7317,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/417827/postdoctoral-researcher-in-urban-economics/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递 / 薪资: 4 600 EUR/month"
   },
   {
@@ -7337,7 +7337,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/417825/postdoctoral-researcher-in-biodiversity-economics/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递 / 薪资: 4 600 EUR/month"
   },
   {
@@ -7357,7 +7357,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/417679/fgses-airess-postdoctoral-researcher-in-applied-economics/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递"
   },
   {
@@ -7381,7 +7381,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/417644/post-doctoral-associate-in-the-division-of-social-science-ssel-dr-andrzej-baranski/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递"
   },
   {
@@ -7401,7 +7401,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/417370/cus-postdoctoral-researcher-in-spatial-data-science-/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递"
   },
   {
@@ -7421,7 +7421,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/417315/postdoctoral-research-fellow-econometrics-/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递 / 薪资: $104,481 to $127,138 plus 17% employer&#39;s superannuation and annual leave loading"
   },
   {
@@ -7449,7 +7449,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/417331/postdoctoral-associate-in-behavioral-and-experimental-social-science/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "Interfolio在线投递 / 导师: Dr. Berkay Özcan & Dr. Ernesto Reuben",
     "comment": "已投递 (导师: Dr. Berkay Özcan & Dr. Ernesto Reuben, 领域: experimental and behavioral economics)",
     "default_status": "applied"
@@ -7483,7 +7483,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/416945/post-doctoral-associate-in-the-center-for-behavioral-institutional-design-c-bid-/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "Interfolio在线投递 (ID: 194023)",
     "comment": "已投递 (C-BID: experimental and behavioral economics, market design)",
     "default_status": "applied"
@@ -7505,7 +7505,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/416712/postdoctoral-fellow-department-of-management/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递"
   },
   {
@@ -7525,7 +7525,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/416556/postdoctoral-fellow-hong-kong-institute-of-business-studies/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递"
   },
   {
@@ -7549,7 +7549,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/415847/post-doctoral-associate-in-the-division-of-social-science-social-research-and-public-policy-/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递"
   },
   {
@@ -7577,7 +7577,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/415846/post-doctoral-associate-in-the-division-of-social-science-economics-/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递"
   },
   {
@@ -7597,7 +7597,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/416604/post-doctoral-fellow-hku-stone-centre-on-socio-economic-inequality-in-asia-/",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递 / 薪资: Competitive salary"
   },
   {
@@ -7617,7 +7617,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/412672/arc-air-postdoctoral-research-fellow-in-behavioral-sciences-innovation-and-market-adoption/",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递"
   },
   {
@@ -7642,7 +7642,7 @@
     "apply_method": "申请材料PDF发送至魏立佳教授邮箱: ljwei@whu.edu.cn",
     "url": "https://groups.google.com/g/esa-announce/c/npgYowV-JLM",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "亚琛工业大学 (RWTH Aachen)",
@@ -7666,7 +7666,7 @@
     "apply_method": "亚琛工大官方招聘平台投递 (Job ID: 12378)",
     "url": "https://groups.google.com/g/esa-announce/c/ppcCTBa5OGU",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "comment": "已投递 (微观、博弈论与市场机制设计: Behavioral and Experimental Economics, Market Design)",
     "default_status": "applied"
   },
@@ -7692,7 +7692,7 @@
     "apply_method": "马斯特里赫特大学官方网申 / 合作导师: Prof. Rob Bauer & Prof. Peiran Jiao",
     "url": "https://groups.google.com/g/esa-announce/c/irCqwSf2Gj4",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "comment": "已投递 (行为金融与可持续金融: Prof. Rob Bauer & Prof. Peiran Jiao)",
     "default_status": "applied"
   },
@@ -7718,7 +7718,7 @@
     "apply_method": "邮件申请至 Haskayne 商学院行为运作管理团队",
     "url": "https://groups.google.com/g/esa-announce/c/W0jSMzsAbqI",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "ZEW欧洲经济研究中心",
@@ -7742,7 +7742,7 @@
     "apply_method": "ZEW招聘系统在线投递",
     "url": "https://groups.google.com/g/esa-announce/c/MSKDeIqA71c",
     "updated_at": "2026-11-24",
-    "is_new": true
+    "is_new": false
   },
   {
     "university": "耶鲁大学 (Yale University)",
@@ -7767,7 +7767,7 @@
     "apply_method": "Interfolio系统直投 (ID: 196204)",
     "comment": "已投递 (CADMD: Algorithms, Data, and Market Design)",
     "default_status": "applied",
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-24"
   },
   {
@@ -7793,7 +7793,7 @@
     "apply_method": "JOE / 邮箱在线投递",
     "comment": "已投递 (GAI: field experimental and empirical economics)",
     "default_status": "applied",
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-24",
     "is_conference": false
   },
@@ -7820,7 +7820,7 @@
     "apply_method": "普林斯顿大学招聘系统直投 / 年薪: ,000",
     "comment": "已投递 (微观理论: micro theory, 年薪14.5万美元)",
     "default_status": "applied",
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-24",
     "is_conference": false
   },
@@ -7847,7 +7847,7 @@
     "apply_method": "JOE系统在线直投 / 合作导师: John List等",
     "comment": "已投递 (实地实验: field experimental, JILAEE)",
     "default_status": "applied",
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-24",
     "is_conference": false
   },
@@ -7874,7 +7874,7 @@
     "apply_method": "UC Berkeley AP Recruit系统直投",
     "comment": "已投递 (微观理论: micro theory, CAMSE)",
     "default_status": "applied",
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-24",
     "is_conference": false
   },
@@ -7901,7 +7901,7 @@
     "apply_method": "Interfolio系统直投 (ID: 194065)",
     "comment": "已投递 (实验经济学奠基所 ESI)",
     "default_status": "applied",
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-24"
   },
   {
@@ -7923,7 +7923,7 @@
     "apply_method": "邮箱投递申请材料至实验室负责人",
     "comment": "已投递 (文化叙事与合作决策: Cultural Narratives, Cooperation and Decision-Making)",
     "default_status": "applied",
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-24"
   },
   {
@@ -7946,7 +7946,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/440038.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -7969,7 +7969,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/438314.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -7992,7 +7992,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/442802.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -8015,7 +8015,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/447582.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -8038,7 +8038,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/385955.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -8061,7 +8061,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/167585.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -8084,7 +8084,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/383481.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -8107,7 +8107,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/426969.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -8130,7 +8130,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/447893.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -8153,7 +8153,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/446561.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -8176,7 +8176,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/447258.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -8199,7 +8199,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/447663.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -8222,7 +8222,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/447581.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -8249,7 +8249,7 @@
       }
     ],
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25"
   },
   {
@@ -8272,7 +8272,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/317224.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25",
     "school_nature": "职业本科"
   },
@@ -8300,7 +8300,8 @@
     ],
     "school_nature": "民办本科",
     "default_status": "applied",
-    "comment": "已投递"
+    "comment": "已投递",
+    "is_new": false
   },
   {
     "university": "三亚学院",
@@ -8324,7 +8325,8 @@
         "url": "http://www.sanyau.edu.cn/"
       }
     ],
-    "school_nature": "民办本科"
+    "school_nature": "民办本科",
+    "is_new": false
   },
   {
     "university": "郑州商学院",
@@ -8348,7 +8350,8 @@
       }
     ],
     "country": "中国",
-    "school_nature": "民办本科"
+    "school_nature": "民办本科",
+    "is_new": false
   },
   {
     "university": "郑州升达经贸管理学院",
@@ -8368,7 +8371,8 @@
       }
     ],
     "country": "中国",
-    "school_nature": "民办本科"
+    "school_nature": "民办本科",
+    "is_new": false
   },
   {
     "university": "湖北商贸学院",
@@ -8388,7 +8392,8 @@
       }
     ],
     "country": "中国",
-    "school_nature": "民办本科"
+    "school_nature": "民办本科",
+    "is_new": false
   },
   {
     "university": "广州商学院",
@@ -8408,7 +8413,8 @@
       }
     ],
     "country": "中国",
-    "school_nature": "民办本科"
+    "school_nature": "民办本科",
+    "is_new": false
   },
   {
     "university": "宁波财经学院",
@@ -8432,7 +8438,8 @@
       }
     ],
     "country": "中国",
-    "school_nature": "民办本科"
+    "school_nature": "民办本科",
+    "is_new": false
   },
   {
     "university": "烟台理工学院",
@@ -8458,7 +8465,7 @@
       }
     ],
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25",
     "school_nature": "民办本科"
   },
@@ -8482,7 +8489,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/385904.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25",
     "school_nature": "民办本科"
   },
@@ -8506,7 +8513,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/420746.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25",
     "school_nature": "民办本科"
   },
@@ -8530,7 +8537,7 @@
     "url": "https://www.gaoxiaojob.com/announcement/detail/210938.html",
     "college_url": "",
     "verified": true,
-    "is_new": true,
+    "is_new": false,
     "updated_at": "2026-11-25",
     "school_nature": "民办独立学院"
   },
@@ -8691,7 +8698,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/418068/um-postdoctoral-fellow/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递"
   },
   {
@@ -8711,7 +8718,7 @@
     ],
     "url": "https://www.timeshighereducation.com/unijobs/listing/418067/um-macao-fellow/?LinkSource=PremiumListing",
     "updated_at": "2026-11-24",
-    "is_new": true,
+    "is_new": false,
     "apply_method": "THE UniJobs在线投递"
   }
 ]

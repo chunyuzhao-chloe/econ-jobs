@@ -25,6 +25,22 @@ def log(msg):
         f.write(formatted + "\n")
 
 def run():
+
+    # 清理超过 48 小时的陈旧 is_new 标记
+    today = datetime.datetime.now().date()
+    two_days_ago = (today - datetime.timedelta(days=2)).isoformat()
+    try:
+        with open(DATA_FILE, 'r', encoding='utf-8') as f:
+            current_jobs = json.load(f)
+        for cj in current_jobs:
+            up_date = cj.get('updated_at', '')
+            if up_date < two_days_ago:
+                cj['is_new'] = False
+        with open(DATA_FILE, 'w', encoding='utf-8') as f:
+            json.dump(current_jobs, f, ensure_ascii=False, indent=2)
+    except Exception as e:
+        pass
+
     log("=== 开始执行经济学教职与博士后招聘看板每日 09:00 更新任务 ===")
     
     # 1. 运行国内与海外增量抓取与字段解析
