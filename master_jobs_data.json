@@ -41,6 +41,10 @@
       {
         "label": "JOE直达",
         "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477790"
+      },
+      {
+        "label": "高校人才网",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/448990.html"
       }
     ],
     "college_url": "",
@@ -1814,6 +1818,10 @@
       {
         "label": "JOE直达",
         "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478531"
+      },
+      {
+        "label": "高校人才网",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/449109.html"
       }
     ],
     "city": "北京",
@@ -3339,6 +3347,10 @@
       {
         "label": "人事处/招聘主页",
         "url": "https://www.hufe.edu.cn/"
+      },
+      {
+        "label": "高校人才网",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/449061.html"
       }
     ],
     "city": "长沙",
@@ -4559,6 +4571,10 @@
       {
         "label": "人事处官方直达",
         "url": "https://hr.hlju.edu.cn/"
+      },
+      {
+        "label": "高校人才网",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/449025.html"
       }
     ],
     "city": "哈尔滨",
@@ -8720,5 +8736,51 @@
     "updated_at": "2026-11-24",
     "is_new": true,
     "apply_method": "THE UniJobs在线投递"
+  },
+  {
+    "id": "gxrc_449110",
+    "university": "中央财经大学",
+    "school": "经济学院",
+    "position": "[教职] 教学科研专任教师 (经济学/数字经济/金融学 编制内人才引进)",
+    "city": "北京",
+    "province": "北京",
+    "country": "中国",
+    "ddl": "2026/12/31",
+    "default_status": "unapplied",
+    "comment": "高校人才网: 理论经济学, 应用经济学, 数字经济, 金融学",
+    "announcement_links": [
+      {
+        "label": "高校人才网",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/449110.html"
+      }
+    ],
+    "url": "https://www.gaoxiaojob.com/announcement/detail/449110.html",
+    "college_url": "https://econ.cufe.edu.cn/",
+    "verified": true,
+    "is_new": true,
+    "updated_at": "2026-11-29"
+  },
+  {
+    "id": "gxrc_448789",
+    "university": "华中师范大学",
+    "school": "经济与工商管理学院",
+    "position": "[教职] 2026国际青年学者论坛专任教师引进 (经济学/金融/工商管理)",
+    "city": "武汉",
+    "province": "湖北",
+    "country": "中国",
+    "ddl": "2026/12/10",
+    "default_status": "unapplied",
+    "comment": "高校人才网: 哲学, 化学, 数学, 法学与法律",
+    "announcement_links": [
+      {
+        "label": "高校人才网",
+        "url": "https://www.gaoxiaojob.com/announcement/detail/448789.html"
+      }
+    ],
+    "url": "https://www.gaoxiaojob.com/announcement/detail/448789.html",
+    "college_url": "https://econ.ccnu.edu.cn/",
+    "verified": true,
+    "is_new": true,
+    "updated_at": "2026-11-29"
   }
 ]

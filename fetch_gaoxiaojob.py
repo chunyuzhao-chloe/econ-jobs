@@ -11,6 +11,11 @@ import re
 import json
 import datetime
 import urllib.request
+import http.cookiejar
+
+cookie_jar = http.cookiejar.CookieJar()
+opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cookie_jar))
+urllib.request.install_opener(opener)
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_FILE = os.path.join(BASE_DIR, "master_jobs_data.json")
@@ -37,11 +42,16 @@ HEADERS = {
     'Sec-Ch-Ua-Platform': '"macOS"',
     'Sec-Fetch-Dest': 'document',
     'Sec-Fetch-Mode': 'navigate',
-    'Sec-Fetch-Site': 'none',
+    'Sec-Fetch-Site': 'same-origin',
+    'Referer': 'https://www.gaoxiaojob.com/',
     'Upgrade-Insecure-Requests': '1'
 }
 
 NON_ACADEMIC_KEYWORDS = [
+    # 增加非高校/非教职过滤
+    '良渚', '国有企业', '国企', '有限公司', '安全生产科学', '事业单位集中', '事业单位联考', 
+    '县事业单位', '区县事业', '品牌传播', '宣传专员', '设备管理处', '质量工程',
+
     '辅导员', '校医', '护士', '幼师', '幼儿', '宿管', '保安', '后勤', 
     '司机', '飞盘', '体育部', '体育教师', '行政管理人员', '教辅人员',
     '科研财务助理', '财务助理', '主办会计', '主管会计', '科员', '药师',
@@ -245,6 +255,12 @@ def parse_detail_page(aid, url, title_fallback=''):
     }
 
 def fetch_and_integrate():
+    print("--> [高校人才网] 初始化网络会话 (获取安全 Cookie)...")
+    try:
+        req0 = urllib.request.Request('https://www.gaoxiaojob.com/', headers=HEADERS)
+        opener.open(req0, timeout=10)
+    except Exception as e:
+        pass
     print("--> [高校人才网] 开始扫描经济学与管理学专区招聘公告...")
     
     announcements = {}
