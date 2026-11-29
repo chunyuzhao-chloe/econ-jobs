@@ -7966,29 +7966,6 @@
     "updated_at": "2026-11-25"
   },
   {
-    "id": "gxrc_438314",
-    "university": "北京理工大学(珠海)",
-    "school": "商学院 / 经济与管理学院",
-    "position": "[教职] 青年学者论坛及专任教师招聘",
-    "city": "珠海",
-    "province": "广东",
-    "country": "中国",
-    "ddl": "2026/12/18",
-    "default_status": "unapplied",
-    "comment": "高校人才网: 外国语言文学, 体育学, 药学, 力学",
-    "announcement_links": [
-      {
-        "label": "高校人才网",
-        "url": "https://www.gaoxiaojob.com/announcement/detail/438314.html"
-      }
-    ],
-    "url": "https://www.gaoxiaojob.com/announcement/detail/438314.html",
-    "college_url": "",
-    "verified": true,
-    "is_new": false,
-    "updated_at": "2026-11-25"
-  },
-  {
     "id": "gxrc_442802",
     "university": "大连外国语大学",
     "school": "国际商学院 / 经济学教学部",
@@ -8150,29 +8127,6 @@
     "updated_at": "2026-11-25"
   },
   {
-    "id": "gxrc_446561",
-    "university": "长江大学",
-    "school": "经济与管理学院",
-    "position": "[教职] 青年学者论坛及专任教师招聘",
-    "city": "荆州",
-    "province": "湖北",
-    "country": "中国",
-    "ddl": "2026/12/18",
-    "default_status": "unapplied",
-    "comment": "高校人才网: 哲学, 水产, 兽医学, 机械工程",
-    "announcement_links": [
-      {
-        "label": "高校人才网",
-        "url": "https://www.gaoxiaojob.com/announcement/detail/446561.html"
-      }
-    ],
-    "url": "https://www.gaoxiaojob.com/announcement/detail/446561.html",
-    "college_url": "",
-    "verified": true,
-    "is_new": false,
-    "updated_at": "2026-11-25"
-  },
-  {
     "id": "gxrc_447258",
     "university": "新疆生产建设兵团党委党校",
     "school": "经济学教研部",
@@ -8213,29 +8167,6 @@
       }
     ],
     "url": "https://www.gaoxiaojob.com/announcement/detail/447663.html",
-    "college_url": "",
-    "verified": true,
-    "is_new": false,
-    "updated_at": "2026-11-25"
-  },
-  {
-    "id": "gxrc_447581",
-    "university": "国防科技大学",
-    "school": "经济/管理相关单位",
-    "position": "[教职] 第二届高地国际青年学者论坛｜诚邀海内外青年学者",
-    "city": "长沙",
-    "province": "湖南",
-    "country": "中国",
-    "ddl": "2026/12/06",
-    "default_status": "unapplied",
-    "comment": "高校人才网: 信息与通信工程, 计算机科学与技术, 控制科学与工程",
-    "announcement_links": [
-      {
-        "label": "高校人才网",
-        "url": "https://www.gaoxiaojob.com/announcement/detail/447581.html"
-      }
-    ],
-    "url": "https://www.gaoxiaojob.com/announcement/detail/447581.html",
     "college_url": "",
     "verified": true,
     "is_new": false,
@@ -8756,29 +8687,6 @@
     ],
     "url": "https://www.gaoxiaojob.com/announcement/detail/449110.html",
     "college_url": "https://econ.cufe.edu.cn/",
-    "verified": true,
-    "is_new": true,
-    "updated_at": "2026-11-29"
-  },
-  {
-    "id": "gxrc_448789",
-    "university": "华中师范大学",
-    "school": "经济与工商管理学院",
-    "position": "[教职] 2026国际青年学者论坛专任教师引进 (经济学/金融/工商管理)",
-    "city": "武汉",
-    "province": "湖北",
-    "country": "中国",
-    "ddl": "2026/12/10",
-    "default_status": "unapplied",
-    "comment": "高校人才网: 哲学, 化学, 数学, 法学与法律",
-    "announcement_links": [
-      {
-        "label": "高校人才网",
-        "url": "https://www.gaoxiaojob.com/announcement/detail/448789.html"
-      }
-    ],
-    "url": "https://www.gaoxiaojob.com/announcement/detail/448789.html",
-    "college_url": "https://econ.ccnu.edu.cn/",
     "verified": true,
     "is_new": true,
     "updated_at": "2026-11-29"

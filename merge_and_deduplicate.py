@@ -12,7 +12,8 @@ BLACKLIST = [
     # 专科高职院校过滤（非本科）
     '武汉商贸职业学院', '苏州高博职业学院',
     # 明确无经济学学科高校
-    '大湾区大学', '香港城市大学(东莞)', '香港城市大学（东莞）'
+    '大湾区大学', '香港城市大学(东莞)', '香港城市大学（东莞）',
+    '论坛', '青年学者论坛', '研讨会'
 ]
 jobs = [j for j in jobs if not any(b in (j.get('university', '') + ' ' + j.get('school', '') + ' ' + j.get('position', '')) for b in BLACKLIST)]
 
