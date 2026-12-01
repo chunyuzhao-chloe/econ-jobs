@@ -8690,5 +8690,49 @@
     "verified": true,
     "is_new": true,
     "updated_at": "2026-11-29"
+  },
+  {
+    "university": "博科尼大学 (Bocconi University)",
+    "school": "Economics",
+    "position": "博士后 (Post-Doc Researcher in Environmental &amp; Behavioral Economics - Università Bocconi)",
+    "city": "米兰",
+    "province": "意大利",
+    "country": "海外",
+    "ddl": "2026/12/30",
+    "college_url": "https://www.unibocconi.eu/wps/wcm/connect/Bocconi/SitoPubblico_EN/Navigation+Tree/Home/Faculty+and+Research/Departments/Ettore+Bocconi+Dep+of+Economics/ETTORE+BOCCONI+DEPARTMENT+OF+ECONOMICS",
+    "announcement_links": [
+      {
+        "label": "EJM直达",
+        "url": "https://econjobmarket.org/positions/13085"
+      },
+      {
+        "label": "官网直达",
+        "url": "https://www.unibocconi.eu/wps/wcm/connect/Bocconi/SitoPubblico_EN/Navigation+Tree/Home/Faculty+and+Research/Departments/Ettore+Bocconi+Dep+of+Economics/ETTORE+BOCCONI+DEPARTMENT+OF+ECONOMICS"
+      }
+    ],
+    "url": "https://econjobmarket.org/positions/13085",
+    "updated_at": "2026-11-24",
+    "is_new": true,
+    "apply_method": "EJM系统在线投递: https://econjobmarket.org/positions/13085"
+  },
+  {
+    "university": "纽约大学阿布扎比分校 (NYU Abu Dhabi)",
+    "school": "Center for Behavioral Institutional Design",
+    "position": "博士后 (Post-Doctoral Associate in the Center for Behavioral Institutional Design (C-BID))",
+    "city": "阿布扎比",
+    "province": "阿联酋",
+    "country": "海外",
+    "ddl": "2027/01/29",
+    "college_url": "https://www.timeshighereducation.com/unijobs/listing/418152/post-doctoral-associate-in-the-center-for-behavioral-institutional-design-c-bid-/?LinkSource=PremiumListing",
+    "announcement_links": [
+      {
+        "label": "THE直达",
+        "url": "https://www.timeshighereducation.com/unijobs/listing/418152/post-doctoral-associate-in-the-center-for-behavioral-institutional-design-c-bid-/?LinkSource=PremiumListing"
+      }
+    ],
+    "url": "https://www.timeshighereducation.com/unijobs/listing/418152/post-doctoral-associate-in-the-center-for-behavioral-institutional-design-c-bid-/?LinkSource=PremiumListing",
+    "updated_at": "2026-11-24",
+    "is_new": true,
+    "apply_method": "THE UniJobs在线投递"
   }
 ]
